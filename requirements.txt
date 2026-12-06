@@ -1,0 +1,8 @@
+# Versões usadas para gerar os resultados do artigo (Python 3.13).
+# scikit-learn precisa ser <= 1.7.2: a partir da 1.8 o One-Class SVM (SGD + Nystroem)
+# produz escores diferentes e a contagem de janelas sinalizadas muda.
+scikit-learn==1.7.2
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+matplotlib==3.11.2

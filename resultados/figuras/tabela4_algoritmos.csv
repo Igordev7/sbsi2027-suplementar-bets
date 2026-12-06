@@ -1,0 +1,6 @@
+algoritmo,silhueta,davies_bouldin,calinski_harabasz,ari_media,ari_dp
+K-Means (k=2),0.368,1.787,5263.046,0.979,0.012
+"Hierárquico aglomerativo (Ward, k=2)",0.357,1.841,5195.319,,
+GMM (k=2),0.269,2.295,3604.684,0.973,0.009
+"DBSCAN (eps=0.80, nao calibrado; 17 clusters, 22.9% ruído)",0.306,0.599,1100.63,,
+"DBSCAN (eps=1.57, calibrado; 6 clusters, 6.7% ruído)",0.383,0.78,1421.546,,

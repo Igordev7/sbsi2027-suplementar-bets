@@ -1,0 +1,5686 @@
+AccountIdentifier,tendencia
+customer1,decrescente
+customer10,crescente
+customer100,estável
+customer1000,crescente
+customer1001,estável
+customer1002,crescente
+customer1003,estável
+customer1004,estável
+customer1005,estável
+customer1006,estável
+customer1007,estável
+customer1008,crescente
+customer1009,decrescente
+customer101,crescente
+customer1010,crescente
+customer1011,estável
+customer1012,decrescente
+customer1013,histórico insuficiente
+customer1014,crescente
+customer1015,decrescente
+customer1016,decrescente
+customer1017,crescente
+customer1018,histórico insuficiente
+customer1019,estável
+customer102,estável
+customer1020,decrescente
+customer1021,estável
+customer1022,crescente
+customer1023,estável
+customer1024,estável
+customer1025,estável
+customer1026,estável
+customer1027,histórico insuficiente
+customer1028,estável
+customer1029,estável
+customer103,decrescente
+customer1030,estável
+customer1031,decrescente
+customer1032,estável
+customer1033,estável
+customer1034,crescente
+customer1035,crescente
+customer1036,crescente
+customer1037,estável
+customer1038,estável
+customer1039,decrescente
+customer104,estável
+customer1040,estável
+customer1041,estável
+customer1042,crescente
+customer1043,histórico insuficiente
+customer1044,crescente
+customer1045,crescente
+customer1046,decrescente
+customer1047,crescente
+customer1048,crescente
+customer1049,crescente
+customer105,histórico insuficiente
+customer1050,estável
+customer1051,crescente
+customer1052,estável
+customer1053,decrescente
+customer1054,histórico insuficiente
+customer1055,crescente
+customer1056,decrescente
+customer1057,crescente
+customer1058,decrescente
+customer1059,crescente
+customer106,estável
+customer1060,decrescente
+customer1061,decrescente
+customer1062,histórico insuficiente
+customer1063,decrescente
+customer1064,estável
+customer1065,histórico insuficiente
+customer1066,crescente
+customer1067,estável
+customer1068,estável
+customer1069,estável
+customer107,estável
+customer1070,estável
+customer1071,decrescente
+customer1072,crescente
+customer1073,estável
+customer1074,crescente
+customer1075,crescente
+customer1076,estável
+customer1077,estável
+customer1078,estável
+customer1079,estável
+customer108,crescente
+customer1080,estável
+customer1081,crescente
+customer1082,estável
+customer1083,decrescente
+customer1084,estável
+customer1085,estável
+customer1086,crescente
+customer1087,histórico insuficiente
+customer1088,estável
+customer1089,estável
+customer109,crescente
+customer1090,estável
+customer1091,estável
+customer1092,estável
+customer1093,estável
+customer1094,histórico insuficiente
+customer1095,estável
+customer1096,estável
+customer1097,estável
+customer1098,decrescente
+customer1099,estável
+customer11,decrescente
+customer110,crescente
+customer1100,decrescente
+customer1101,decrescente
+customer1102,crescente
+customer1103,histórico insuficiente
+customer1104,crescente
+customer1105,decrescente
+customer1106,decrescente
+customer1107,estável
+customer1108,estável
+customer1109,crescente
+customer111,estável
+customer1110,estável
+customer1111,crescente
+customer1112,decrescente
+customer1113,estável
+customer1114,decrescente
+customer1115,crescente
+customer1116,estável
+customer1117,histórico insuficiente
+customer1118,crescente
+customer1119,estável
+customer112,crescente
+customer1120,estável
+customer1121,histórico insuficiente
+customer1122,decrescente
+customer1123,crescente
+customer1124,crescente
+customer1125,estável
+customer1126,estável
+customer1127,estável
+customer1128,crescente
+customer1129,histórico insuficiente
+customer113,decrescente
+customer1130,estável
+customer1131,crescente
+customer1132,crescente
+customer1133,crescente
+customer1134,decrescente
+customer1135,crescente
+customer1136,histórico insuficiente
+customer1137,crescente
+customer1138,estável
+customer1139,estável
+customer114,estável
+customer1140,estável
+customer1141,estável
+customer1142,crescente
+customer1143,estável
+customer1144,decrescente
+customer1145,decrescente
+customer1146,decrescente
+customer1147,crescente
+customer1148,decrescente
+customer1149,decrescente
+customer115,decrescente
+customer1150,crescente
+customer1151,decrescente
+customer1152,crescente
+customer1153,estável
+customer1154,estável
+customer1155,estável
+customer1156,estável
+customer1157,estável
+customer1158,estável
+customer1159,estável
+customer116,decrescente
+customer1160,decrescente
+customer1161,crescente
+customer1162,histórico insuficiente
+customer1163,crescente
+customer1164,crescente
+customer1165,crescente
+customer1166,histórico insuficiente
+customer1167,crescente
+customer1168,histórico insuficiente
+customer1169,estável
+customer117,crescente
+customer1170,estável
+customer1171,crescente
+customer1172,crescente
+customer1173,crescente
+customer1174,estável
+customer1175,decrescente
+customer1176,estável
+customer1177,decrescente
+customer1178,estável
+customer1179,estável
+customer118,histórico insuficiente
+customer1180,estável
+customer1181,estável
+customer1182,estável
+customer1183,estável
+customer1184,estável
+customer1185,estável
+customer1186,crescente
+customer1187,estável
+customer1188,histórico insuficiente
+customer1189,estável
+customer119,estável
+customer1190,decrescente
+customer1191,crescente
+customer1192,crescente
+customer1193,estável
+customer1194,crescente
+customer1195,crescente
+customer1196,crescente
+customer1197,estável
+customer1198,crescente
+customer1199,estável
+customer12,decrescente
+customer120,decrescente
+customer1200,histórico insuficiente
+customer1201,estável
+customer1202,histórico insuficiente
+customer1203,estável
+customer1204,estável
+customer1205,estável
+customer1206,histórico insuficiente
+customer1207,crescente
+customer1208,decrescente
+customer1209,estável
+customer121,estável
+customer1210,decrescente
+customer1211,crescente
+customer1212,estável
+customer1213,estável
+customer1214,estável
+customer1215,estável
+customer1216,decrescente
+customer1217,histórico insuficiente
+customer1218,estável
+customer1219,estável
+customer122,crescente
+customer1220,estável
+customer1221,estável
+customer1222,estável
+customer1223,histórico insuficiente
+customer1224,histórico insuficiente
+customer1225,estável
+customer1226,estável
+customer1227,histórico insuficiente
+customer1228,crescente
+customer1229,estável
+customer123,estável
+customer1230,histórico insuficiente
+customer1231,estável
+customer1232,estável
+customer1233,decrescente
+customer1234,estável
+customer1235,histórico insuficiente
+customer1236,estável
+customer1237,crescente
+customer1238,estável
+customer1239,estável
+customer124,estável
+customer1240,estável
+customer1241,histórico insuficiente
+customer1242,estável
+customer1243,estável
+customer1244,histórico insuficiente
+customer1245,decrescente
+customer1246,histórico insuficiente
+customer1247,estável
+customer1248,decrescente
+customer1249,crescente
+customer125,decrescente
+customer1250,histórico insuficiente
+customer1251,crescente
+customer1252,decrescente
+customer1253,decrescente
+customer1254,histórico insuficiente
+customer1255,crescente
+customer1256,decrescente
+customer1257,crescente
+customer1258,estável
+customer1259,crescente
+customer126,crescente
+customer1260,crescente
+customer1261,decrescente
+customer1262,estável
+customer1263,estável
+customer1264,crescente
+customer1265,estável
+customer1266,estável
+customer1267,crescente
+customer1268,estável
+customer1269,estável
+customer127,estável
+customer1270,crescente
+customer1271,crescente
+customer1272,histórico insuficiente
+customer1273,estável
+customer1274,crescente
+customer1275,crescente
+customer1276,estável
+customer1277,estável
+customer1278,estável
+customer1279,estável
+customer128,estável
+customer1280,decrescente
+customer1281,estável
+customer1282,histórico insuficiente
+customer1283,estável
+customer1284,histórico insuficiente
+customer1285,estável
+customer1286,estável
+customer1287,histórico insuficiente
+customer1288,crescente
+customer1289,decrescente
+customer129,estável
+customer1290,histórico insuficiente
+customer1291,crescente
+customer1292,estável
+customer1293,decrescente
+customer1294,histórico insuficiente
+customer1295,estável
+customer1296,crescente
+customer1297,decrescente
+customer1298,histórico insuficiente
+customer1299,estável
+customer13,estável
+customer130,estável
+customer1300,decrescente
+customer1301,histórico insuficiente
+customer1302,estável
+customer1303,estável
+customer1304,histórico insuficiente
+customer1305,decrescente
+customer1306,decrescente
+customer1307,estável
+customer1308,histórico insuficiente
+customer1309,estável
+customer131,decrescente
+customer1310,estável
+customer1311,histórico insuficiente
+customer1312,estável
+customer1313,histórico insuficiente
+customer1314,decrescente
+customer1315,estável
+customer1316,estável
+customer1317,estável
+customer1318,estável
+customer1319,histórico insuficiente
+customer132,decrescente
+customer1320,crescente
+customer1321,histórico insuficiente
+customer1322,estável
+customer1323,estável
+customer1324,crescente
+customer1325,decrescente
+customer1326,estável
+customer1327,histórico insuficiente
+customer1328,estável
+customer1329,crescente
+customer133,crescente
+customer1330,crescente
+customer1331,crescente
+customer1332,histórico insuficiente
+customer1333,estável
+customer1334,crescente
+customer1335,estável
+customer1336,estável
+customer1337,decrescente
+customer1338,estável
+customer1339,crescente
+customer134,decrescente
+customer1340,crescente
+customer1341,crescente
+customer1342,crescente
+customer1343,histórico insuficiente
+customer1344,estável
+customer1345,decrescente
+customer1346,crescente
+customer1347,histórico insuficiente
+customer1348,histórico insuficiente
+customer1349,decrescente
+customer135,estável
+customer1350,histórico insuficiente
+customer1351,estável
+customer1352,histórico insuficiente
+customer1353,decrescente
+customer1354,estável
+customer1355,estável
+customer1356,estável
+customer1357,decrescente
+customer1358,estável
+customer1359,decrescente
+customer136,decrescente
+customer1360,decrescente
+customer1361,decrescente
+customer1362,histórico insuficiente
+customer1363,estável
+customer1364,estável
+customer1365,estável
+customer1366,decrescente
+customer1367,estável
+customer1368,estável
+customer1369,histórico insuficiente
+customer137,estável
+customer1370,estável
+customer1371,decrescente
+customer1372,histórico insuficiente
+customer1373,histórico insuficiente
+customer1374,crescente
+customer1375,histórico insuficiente
+customer1376,decrescente
+customer1377,histórico insuficiente
+customer1378,estável
+customer1379,estável
+customer138,decrescente
+customer1380,crescente
+customer1381,estável
+customer1382,decrescente
+customer1383,crescente
+customer1384,decrescente
+customer1385,crescente
+customer1386,estável
+customer1387,crescente
+customer1388,histórico insuficiente
+customer1389,estável
+customer139,estável
+customer1390,histórico insuficiente
+customer1391,histórico insuficiente
+customer1392,histórico insuficiente
+customer1393,crescente
+customer1394,histórico insuficiente
+customer1395,crescente
+customer1396,crescente
+customer1397,crescente
+customer1398,histórico insuficiente
+customer1399,estável
+customer14,histórico insuficiente
+customer140,estável
+customer1400,crescente
+customer1401,estável
+customer1402,crescente
+customer1403,decrescente
+customer1404,histórico insuficiente
+customer1405,estável
+customer1406,estável
+customer1407,estável
+customer1408,decrescente
+customer1409,estável
+customer141,estável
+customer1410,decrescente
+customer1411,estável
+customer1412,crescente
+customer1413,estável
+customer1414,estável
+customer1415,crescente
+customer1416,crescente
+customer1417,crescente
+customer1418,estável
+customer1419,histórico insuficiente
+customer142,decrescente
+customer1420,crescente
+customer1421,crescente
+customer1422,histórico insuficiente
+customer1423,estável
+customer1424,decrescente
+customer1425,decrescente
+customer1426,estável
+customer1427,estável
+customer1428,crescente
+customer1429,histórico insuficiente
+customer143,estável
+customer1430,decrescente
+customer1431,histórico insuficiente
+customer1432,crescente
+customer1433,crescente
+customer1434,estável
+customer1435,histórico insuficiente
+customer1436,estável
+customer1437,estável
+customer1438,histórico insuficiente
+customer1439,estável
+customer144,estável
+customer1440,decrescente
+customer1441,crescente
+customer1442,decrescente
+customer1443,estável
+customer1444,histórico insuficiente
+customer1445,estável
+customer1446,crescente
+customer1447,decrescente
+customer1448,estável
+customer1449,estável
+customer145,estável
+customer1450,estável
+customer1451,decrescente
+customer1452,crescente
+customer1453,histórico insuficiente
+customer1454,histórico insuficiente
+customer1455,histórico insuficiente
+customer1456,estável
+customer1457,decrescente
+customer1458,decrescente
+customer1459,estável
+customer146,estável
+customer1460,crescente
+customer1461,histórico insuficiente
+customer1462,histórico insuficiente
+customer1463,estável
+customer1464,histórico insuficiente
+customer1465,crescente
+customer1466,estável
+customer1467,estável
+customer1468,decrescente
+customer1469,estável
+customer147,estável
+customer1470,estável
+customer1471,crescente
+customer1472,estável
+customer1473,estável
+customer1474,decrescente
+customer1475,estável
+customer1476,decrescente
+customer1477,estável
+customer1478,estável
+customer1479,decrescente
+customer148,estável
+customer1480,histórico insuficiente
+customer1481,estável
+customer1482,histórico insuficiente
+customer1483,crescente
+customer1484,crescente
+customer1485,estável
+customer1486,estável
+customer1487,histórico insuficiente
+customer1488,histórico insuficiente
+customer1489,estável
+customer149,estável
+customer1490,crescente
+customer1491,crescente
+customer1492,histórico insuficiente
+customer1493,estável
+customer1494,crescente
+customer1495,estável
+customer1496,estável
+customer1497,decrescente
+customer1498,decrescente
+customer1499,estável
+customer15,estável
+customer150,crescente
+customer1500,histórico insuficiente
+customer1501,histórico insuficiente
+customer1502,histórico insuficiente
+customer1503,crescente
+customer1504,histórico insuficiente
+customer1505,estável
+customer1506,histórico insuficiente
+customer1507,decrescente
+customer1508,histórico insuficiente
+customer1509,estável
+customer151,crescente
+customer1510,decrescente
+customer1511,decrescente
+customer1512,crescente
+customer1513,crescente
+customer1514,estável
+customer1515,crescente
+customer1516,estável
+customer1517,estável
+customer1518,estável
+customer1519,crescente
+customer152,crescente
+customer1520,decrescente
+customer1521,decrescente
+customer1522,estável
+customer1523,estável
+customer1524,decrescente
+customer1525,estável
+customer1526,histórico insuficiente
+customer1527,histórico insuficiente
+customer1528,estável
+customer1529,decrescente
+customer153,histórico insuficiente
+customer1530,histórico insuficiente
+customer1531,histórico insuficiente
+customer1532,estável
+customer1533,crescente
+customer1534,crescente
+customer1535,estável
+customer1536,crescente
+customer1537,estável
+customer1538,estável
+customer1539,estável
+customer154,decrescente
+customer1540,estável
+customer1541,decrescente
+customer1542,estável
+customer1543,decrescente
+customer1544,estável
+customer1545,crescente
+customer1546,histórico insuficiente
+customer1547,histórico insuficiente
+customer1548,histórico insuficiente
+customer1549,crescente
+customer155,estável
+customer1550,crescente
+customer1551,crescente
+customer1552,histórico insuficiente
+customer1553,decrescente
+customer1554,histórico insuficiente
+customer1555,estável
+customer1556,crescente
+customer1557,estável
+customer1558,estável
+customer1559,crescente
+customer156,decrescente
+customer1560,crescente
+customer1561,decrescente
+customer1562,crescente
+customer1563,crescente
+customer1564,estável
+customer1565,crescente
+customer1566,estável
+customer1567,estável
+customer1568,estável
+customer1569,decrescente
+customer157,decrescente
+customer1570,crescente
+customer1571,estável
+customer1572,estável
+customer1573,estável
+customer1574,crescente
+customer1575,estável
+customer1576,estável
+customer1577,estável
+customer1578,estável
+customer1579,crescente
+customer158,decrescente
+customer1580,crescente
+customer1581,decrescente
+customer1582,estável
+customer1583,estável
+customer1584,estável
+customer1585,crescente
+customer1586,estável
+customer1587,histórico insuficiente
+customer1588,histórico insuficiente
+customer1589,histórico insuficiente
+customer159,decrescente
+customer1590,estável
+customer1591,histórico insuficiente
+customer1592,estável
+customer1593,histórico insuficiente
+customer1594,decrescente
+customer1595,crescente
+customer1596,estável
+customer1597,histórico insuficiente
+customer1598,estável
+customer1599,estável
+customer16,decrescente
+customer160,decrescente
+customer1600,decrescente
+customer1601,estável
+customer1602,crescente
+customer1603,crescente
+customer1604,crescente
+customer1605,estável
+customer1606,crescente
+customer1607,crescente
+customer1608,estável
+customer1609,histórico insuficiente
+customer161,decrescente
+customer1610,estável
+customer1611,histórico insuficiente
+customer1612,estável
+customer1613,histórico insuficiente
+customer1614,histórico insuficiente
+customer1615,crescente
+customer1616,estável
+customer1617,estável
+customer1618,estável
+customer1619,estável
+customer162,estável
+customer1620,crescente
+customer1621,crescente
+customer1622,estável
+customer1623,histórico insuficiente
+customer1624,estável
+customer1625,crescente
+customer1626,estável
+customer1627,crescente
+customer1628,estável
+customer1629,estável
+customer163,decrescente
+customer1630,decrescente
+customer1631,histórico insuficiente
+customer1632,estável
+customer1633,decrescente
+customer1634,histórico insuficiente
+customer1635,histórico insuficiente
+customer1636,estável
+customer1637,crescente
+customer1638,estável
+customer1639,estável
+customer164,estável
+customer1640,crescente
+customer1641,decrescente
+customer1642,crescente
+customer1643,estável
+customer1644,histórico insuficiente
+customer1645,estável
+customer1646,histórico insuficiente
+customer1647,crescente
+customer1648,crescente
+customer1649,decrescente
+customer165,estável
+customer1650,estável
+customer1651,histórico insuficiente
+customer1652,decrescente
+customer1653,decrescente
+customer1654,crescente
+customer1655,estável
+customer1656,crescente
+customer1657,estável
+customer1658,estável
+customer1659,histórico insuficiente
+customer166,estável
+customer1660,estável
+customer1661,histórico insuficiente
+customer1662,estável
+customer1663,histórico insuficiente
+customer1664,crescente
+customer1665,crescente
+customer1666,decrescente
+customer1667,estável
+customer1668,estável
+customer1669,crescente
+customer167,histórico insuficiente
+customer1670,crescente
+customer1671,histórico insuficiente
+customer1672,crescente
+customer1673,decrescente
+customer1674,estável
+customer1675,crescente
+customer1676,histórico insuficiente
+customer1677,histórico insuficiente
+customer1678,estável
+customer1679,estável
+customer168,estável
+customer1680,estável
+customer1681,estável
+customer1682,decrescente
+customer1683,estável
+customer1684,decrescente
+customer1685,crescente
+customer1686,estável
+customer1687,histórico insuficiente
+customer1688,crescente
+customer1689,histórico insuficiente
+customer169,estável
+customer1690,estável
+customer1691,histórico insuficiente
+customer1692,histórico insuficiente
+customer1693,estável
+customer1694,crescente
+customer1695,crescente
+customer1696,crescente
+customer1697,estável
+customer1698,histórico insuficiente
+customer1699,decrescente
+customer17,estável
+customer170,estável
+customer1700,estável
+customer1701,decrescente
+customer1702,estável
+customer1703,estável
+customer1704,crescente
+customer1705,estável
+customer1706,histórico insuficiente
+customer1707,estável
+customer1708,crescente
+customer1709,estável
+customer171,estável
+customer1710,histórico insuficiente
+customer1711,crescente
+customer1712,histórico insuficiente
+customer1713,estável
+customer1714,histórico insuficiente
+customer1715,estável
+customer1716,estável
+customer1717,crescente
+customer1718,estável
+customer1719,estável
+customer172,estável
+customer1720,estável
+customer1721,estável
+customer1722,crescente
+customer1723,estável
+customer1724,estável
+customer1725,crescente
+customer1726,estável
+customer1727,histórico insuficiente
+customer1728,estável
+customer1729,histórico insuficiente
+customer173,crescente
+customer1730,histórico insuficiente
+customer1731,estável
+customer1732,histórico insuficiente
+customer1733,crescente
+customer1734,estável
+customer1735,histórico insuficiente
+customer1736,estável
+customer1737,histórico insuficiente
+customer1738,estável
+customer1739,estável
+customer174,decrescente
+customer1740,estável
+customer1741,histórico insuficiente
+customer1742,estável
+customer1743,histórico insuficiente
+customer1744,decrescente
+customer1745,crescente
+customer1746,estável
+customer1747,crescente
+customer1748,estável
+customer1749,crescente
+customer175,histórico insuficiente
+customer1750,crescente
+customer1751,estável
+customer1752,estável
+customer1753,crescente
+customer1754,estável
+customer1755,histórico insuficiente
+customer1756,estável
+customer1757,estável
+customer1758,crescente
+customer1759,estável
+customer176,estável
+customer1760,crescente
+customer1761,crescente
+customer1762,histórico insuficiente
+customer1763,decrescente
+customer1764,estável
+customer1765,estável
+customer1766,estável
+customer1767,histórico insuficiente
+customer1768,estável
+customer1769,crescente
+customer177,estável
+customer1770,decrescente
+customer1771,crescente
+customer1772,histórico insuficiente
+customer1773,estável
+customer1774,histórico insuficiente
+customer1775,estável
+customer1776,estável
+customer1777,estável
+customer1778,histórico insuficiente
+customer1779,estável
+customer178,histórico insuficiente
+customer1780,estável
+customer1781,histórico insuficiente
+customer1782,estável
+customer1783,crescente
+customer1784,estável
+customer1785,histórico insuficiente
+customer1786,crescente
+customer1787,histórico insuficiente
+customer1788,histórico insuficiente
+customer1789,histórico insuficiente
+customer179,estável
+customer1790,crescente
+customer1791,estável
+customer1792,estável
+customer1793,histórico insuficiente
+customer1794,estável
+customer1795,histórico insuficiente
+customer1796,histórico insuficiente
+customer1797,estável
+customer1798,estável
+customer1799,estável
+customer18,crescente
+customer180,estável
+customer1800,histórico insuficiente
+customer1801,crescente
+customer1802,estável
+customer1803,estável
+customer1804,crescente
+customer1805,estável
+customer1806,estável
+customer1807,decrescente
+customer1808,estável
+customer1809,estável
+customer181,histórico insuficiente
+customer1810,crescente
+customer1811,crescente
+customer1812,estável
+customer1813,estável
+customer1814,crescente
+customer1815,histórico insuficiente
+customer1816,estável
+customer1817,crescente
+customer1818,crescente
+customer1819,crescente
+customer182,crescente
+customer1820,crescente
+customer1821,crescente
+customer1822,estável
+customer1823,histórico insuficiente
+customer1824,decrescente
+customer1825,estável
+customer1826,crescente
+customer1827,estável
+customer1828,histórico insuficiente
+customer1829,histórico insuficiente
+customer183,estável
+customer1830,estável
+customer1831,estável
+customer1832,decrescente
+customer1833,histórico insuficiente
+customer1834,estável
+customer1835,estável
+customer1836,crescente
+customer1837,histórico insuficiente
+customer1838,crescente
+customer1839,estável
+customer184,estável
+customer1840,histórico insuficiente
+customer1841,decrescente
+customer1842,decrescente
+customer1843,histórico insuficiente
+customer1844,estável
+customer1845,histórico insuficiente
+customer1846,estável
+customer1847,decrescente
+customer1848,decrescente
+customer1849,crescente
+customer185,decrescente
+customer1850,histórico insuficiente
+customer1851,decrescente
+customer1852,crescente
+customer1853,histórico insuficiente
+customer1854,decrescente
+customer1855,crescente
+customer1856,histórico insuficiente
+customer1857,estável
+customer1858,decrescente
+customer1859,crescente
+customer186,crescente
+customer1860,histórico insuficiente
+customer1861,crescente
+customer1862,estável
+customer1863,estável
+customer1864,estável
+customer1865,crescente
+customer1866,decrescente
+customer1867,decrescente
+customer1868,decrescente
+customer1869,histórico insuficiente
+customer187,decrescente
+customer1870,histórico insuficiente
+customer1871,crescente
+customer1872,histórico insuficiente
+customer1873,estável
+customer1874,histórico insuficiente
+customer1875,histórico insuficiente
+customer1876,histórico insuficiente
+customer1877,decrescente
+customer1878,estável
+customer1879,decrescente
+customer188,estável
+customer1880,decrescente
+customer1881,histórico insuficiente
+customer1882,estável
+customer1883,estável
+customer1884,estável
+customer1885,estável
+customer1886,crescente
+customer1887,histórico insuficiente
+customer1888,histórico insuficiente
+customer1889,histórico insuficiente
+customer189,crescente
+customer1890,estável
+customer1891,histórico insuficiente
+customer1892,histórico insuficiente
+customer1893,estável
+customer1894,decrescente
+customer1895,histórico insuficiente
+customer1896,crescente
+customer1897,estável
+customer1898,estável
+customer1899,estável
+customer19,estável
+customer190,crescente
+customer1900,estável
+customer1901,crescente
+customer1902,crescente
+customer1903,crescente
+customer1904,decrescente
+customer1905,crescente
+customer1906,crescente
+customer1907,histórico insuficiente
+customer1908,histórico insuficiente
+customer1909,estável
+customer191,estável
+customer1910,decrescente
+customer1911,crescente
+customer1912,crescente
+customer1913,estável
+customer1914,estável
+customer1915,crescente
+customer1916,estável
+customer1917,estável
+customer1918,estável
+customer1919,estável
+customer192,estável
+customer1920,histórico insuficiente
+customer1921,crescente
+customer1922,crescente
+customer1923,decrescente
+customer1924,decrescente
+customer1925,crescente
+customer1926,estável
+customer1927,estável
+customer1928,decrescente
+customer1929,crescente
+customer193,estável
+customer1930,estável
+customer1931,crescente
+customer1932,histórico insuficiente
+customer1933,crescente
+customer1934,decrescente
+customer1935,decrescente
+customer1936,histórico insuficiente
+customer1937,histórico insuficiente
+customer1938,crescente
+customer1939,estável
+customer194,crescente
+customer1940,estável
+customer1941,estável
+customer1942,estável
+customer1943,estável
+customer1944,estável
+customer1945,decrescente
+customer1946,estável
+customer1947,histórico insuficiente
+customer1948,estável
+customer1949,estável
+customer195,crescente
+customer1950,crescente
+customer1951,decrescente
+customer1952,crescente
+customer1953,estável
+customer1954,estável
+customer1955,estável
+customer1956,histórico insuficiente
+customer1957,histórico insuficiente
+customer1958,estável
+customer1959,decrescente
+customer196,histórico insuficiente
+customer1960,histórico insuficiente
+customer1961,estável
+customer1962,estável
+customer1963,estável
+customer1964,decrescente
+customer1965,estável
+customer1966,decrescente
+customer1967,histórico insuficiente
+customer1968,crescente
+customer1969,estável
+customer197,estável
+customer1970,decrescente
+customer1971,estável
+customer1972,estável
+customer1973,crescente
+customer1974,estável
+customer1975,histórico insuficiente
+customer1976,estável
+customer1977,histórico insuficiente
+customer1978,crescente
+customer1979,estável
+customer198,estável
+customer1980,histórico insuficiente
+customer1981,estável
+customer1982,decrescente
+customer1983,estável
+customer1984,crescente
+customer1985,decrescente
+customer1986,estável
+customer1987,estável
+customer1988,estável
+customer1989,histórico insuficiente
+customer199,decrescente
+customer1990,crescente
+customer1991,histórico insuficiente
+customer1992,decrescente
+customer1993,crescente
+customer1994,crescente
+customer1995,histórico insuficiente
+customer1996,estável
+customer1997,estável
+customer1998,estável
+customer1999,crescente
+customer2,estável
+customer20,estável
+customer200,estável
+customer2000,crescente
+customer2001,histórico insuficiente
+customer2002,estável
+customer2003,histórico insuficiente
+customer2004,histórico insuficiente
+customer2005,estável
+customer2006,estável
+customer2007,estável
+customer2008,estável
+customer2009,histórico insuficiente
+customer201,decrescente
+customer2010,histórico insuficiente
+customer2011,estável
+customer2012,crescente
+customer2013,crescente
+customer2014,crescente
+customer2015,estável
+customer2016,crescente
+customer2017,crescente
+customer2018,crescente
+customer2019,estável
+customer202,estável
+customer2020,estável
+customer2021,histórico insuficiente
+customer2022,histórico insuficiente
+customer2023,histórico insuficiente
+customer2024,crescente
+customer2025,estável
+customer2026,histórico insuficiente
+customer2027,estável
+customer2028,crescente
+customer2029,histórico insuficiente
+customer203,estável
+customer2030,crescente
+customer2031,estável
+customer2032,histórico insuficiente
+customer2033,histórico insuficiente
+customer2034,crescente
+customer2035,estável
+customer2036,crescente
+customer2037,decrescente
+customer2038,estável
+customer2039,estável
+customer204,estável
+customer2040,estável
+customer2041,estável
+customer2042,estável
+customer2043,crescente
+customer2044,estável
+customer2045,histórico insuficiente
+customer2046,histórico insuficiente
+customer2047,estável
+customer2048,histórico insuficiente
+customer2049,decrescente
+customer205,decrescente
+customer2050,crescente
+customer2051,estável
+customer2052,histórico insuficiente
+customer2053,estável
+customer2054,estável
+customer2055,decrescente
+customer2056,estável
+customer2057,estável
+customer2058,crescente
+customer2059,estável
+customer206,crescente
+customer2060,histórico insuficiente
+customer2061,estável
+customer2062,decrescente
+customer2063,decrescente
+customer2064,decrescente
+customer2065,decrescente
+customer2066,histórico insuficiente
+customer2067,crescente
+customer2068,estável
+customer2069,crescente
+customer207,crescente
+customer2070,estável
+customer2071,estável
+customer2072,histórico insuficiente
+customer2073,histórico insuficiente
+customer2074,decrescente
+customer2075,estável
+customer2076,histórico insuficiente
+customer2077,histórico insuficiente
+customer2078,histórico insuficiente
+customer2079,estável
+customer208,crescente
+customer2080,estável
+customer2081,estável
+customer2082,estável
+customer2083,crescente
+customer2084,estável
+customer2085,histórico insuficiente
+customer2086,estável
+customer2087,estável
+customer2088,estável
+customer2089,estável
+customer209,decrescente
+customer2090,estável
+customer2091,crescente
+customer2092,estável
+customer2093,estável
+customer2094,decrescente
+customer2095,estável
+customer2096,estável
+customer2097,estável
+customer2098,histórico insuficiente
+customer2099,estável
+customer21,decrescente
+customer210,decrescente
+customer2100,estável
+customer2101,estável
+customer2102,estável
+customer2103,histórico insuficiente
+customer2104,estável
+customer2105,estável
+customer2106,estável
+customer2107,histórico insuficiente
+customer2108,crescente
+customer2109,crescente
+customer211,estável
+customer2110,histórico insuficiente
+customer2111,histórico insuficiente
+customer2112,estável
+customer2113,estável
+customer2114,decrescente
+customer2115,estável
+customer2116,decrescente
+customer2117,histórico insuficiente
+customer2118,decrescente
+customer2119,histórico insuficiente
+customer212,crescente
+customer2120,histórico insuficiente
+customer2121,estável
+customer2122,estável
+customer2123,decrescente
+customer2124,crescente
+customer2125,decrescente
+customer2126,crescente
+customer2127,decrescente
+customer2128,estável
+customer2129,estável
+customer213,decrescente
+customer2130,estável
+customer2131,crescente
+customer2132,decrescente
+customer2133,histórico insuficiente
+customer2134,histórico insuficiente
+customer2135,estável
+customer2136,histórico insuficiente
+customer2137,estável
+customer2138,estável
+customer2139,histórico insuficiente
+customer214,decrescente
+customer2140,crescente
+customer2141,estável
+customer2142,decrescente
+customer2143,estável
+customer2144,estável
+customer2145,histórico insuficiente
+customer2146,histórico insuficiente
+customer2147,estável
+customer2148,histórico insuficiente
+customer2149,estável
+customer215,decrescente
+customer2150,estável
+customer2151,estável
+customer2152,estável
+customer2153,crescente
+customer2154,crescente
+customer2155,decrescente
+customer2156,crescente
+customer2157,crescente
+customer2158,estável
+customer2159,estável
+customer216,estável
+customer2160,decrescente
+customer2161,estável
+customer2162,histórico insuficiente
+customer2163,crescente
+customer2164,crescente
+customer2165,estável
+customer2166,crescente
+customer2167,decrescente
+customer2168,histórico insuficiente
+customer2169,estável
+customer217,estável
+customer2170,estável
+customer2171,estável
+customer2172,crescente
+customer2173,crescente
+customer2174,estável
+customer2175,estável
+customer2176,estável
+customer2177,decrescente
+customer2178,histórico insuficiente
+customer2179,estável
+customer218,crescente
+customer2180,estável
+customer2181,histórico insuficiente
+customer2182,crescente
+customer2183,histórico insuficiente
+customer2184,histórico insuficiente
+customer2185,estável
+customer2186,histórico insuficiente
+customer2187,histórico insuficiente
+customer2188,crescente
+customer2189,estável
+customer219,crescente
+customer2190,histórico insuficiente
+customer2191,decrescente
+customer2192,decrescente
+customer2193,histórico insuficiente
+customer2194,crescente
+customer2195,estável
+customer2196,histórico insuficiente
+customer2197,histórico insuficiente
+customer2198,histórico insuficiente
+customer2199,histórico insuficiente
+customer22,estável
+customer220,decrescente
+customer2200,crescente
+customer2201,decrescente
+customer2202,histórico insuficiente
+customer2203,histórico insuficiente
+customer2204,crescente
+customer2205,decrescente
+customer2206,decrescente
+customer2207,crescente
+customer2208,decrescente
+customer2209,histórico insuficiente
+customer221,estável
+customer2210,histórico insuficiente
+customer2211,estável
+customer2212,histórico insuficiente
+customer2213,estável
+customer2214,histórico insuficiente
+customer2215,estável
+customer2216,decrescente
+customer2217,estável
+customer2218,crescente
+customer2219,estável
+customer222,crescente
+customer2220,crescente
+customer2221,histórico insuficiente
+customer2222,histórico insuficiente
+customer2223,estável
+customer2224,decrescente
+customer2225,crescente
+customer2226,decrescente
+customer2227,estável
+customer2228,estável
+customer2229,estável
+customer223,estável
+customer2230,estável
+customer2231,histórico insuficiente
+customer2232,crescente
+customer2233,estável
+customer2234,crescente
+customer2235,histórico insuficiente
+customer2236,histórico insuficiente
+customer2237,estável
+customer2238,crescente
+customer2239,estável
+customer224,crescente
+customer2240,histórico insuficiente
+customer2241,histórico insuficiente
+customer2242,estável
+customer2243,estável
+customer2244,estável
+customer2245,estável
+customer2246,crescente
+customer2247,estável
+customer2248,decrescente
+customer2249,crescente
+customer225,estável
+customer2250,crescente
+customer2251,crescente
+customer2252,crescente
+customer2253,histórico insuficiente
+customer2254,crescente
+customer2255,estável
+customer2256,estável
+customer2257,decrescente
+customer2258,histórico insuficiente
+customer2259,estável
+customer226,decrescente
+customer2260,histórico insuficiente
+customer2261,estável
+customer2262,histórico insuficiente
+customer2263,histórico insuficiente
+customer2264,histórico insuficiente
+customer2265,decrescente
+customer2266,histórico insuficiente
+customer2267,crescente
+customer2268,crescente
+customer2269,estável
+customer227,estável
+customer2270,crescente
+customer2271,decrescente
+customer2272,histórico insuficiente
+customer2273,estável
+customer2274,estável
+customer2275,estável
+customer2276,histórico insuficiente
+customer2277,histórico insuficiente
+customer2278,histórico insuficiente
+customer2279,decrescente
+customer228,decrescente
+customer2280,histórico insuficiente
+customer2281,estável
+customer2282,estável
+customer2283,histórico insuficiente
+customer2284,estável
+customer2285,estável
+customer2286,crescente
+customer2287,crescente
+customer2288,crescente
+customer2289,estável
+customer229,estável
+customer2290,crescente
+customer2291,histórico insuficiente
+customer2292,estável
+customer2293,estável
+customer2294,histórico insuficiente
+customer2295,estável
+customer2296,estável
+customer2297,crescente
+customer2298,histórico insuficiente
+customer2299,histórico insuficiente
+customer23,estável
+customer230,histórico insuficiente
+customer2300,decrescente
+customer2301,estável
+customer2302,crescente
+customer2303,decrescente
+customer2304,crescente
+customer2305,decrescente
+customer2306,crescente
+customer2307,estável
+customer2308,estável
+customer2309,crescente
+customer231,estável
+customer2310,estável
+customer2311,histórico insuficiente
+customer2312,crescente
+customer2313,histórico insuficiente
+customer2314,estável
+customer2315,crescente
+customer2316,estável
+customer2317,crescente
+customer2318,estável
+customer2319,estável
+customer232,decrescente
+customer2320,histórico insuficiente
+customer2321,crescente
+customer2322,estável
+customer2323,histórico insuficiente
+customer2324,crescente
+customer2325,estável
+customer2326,histórico insuficiente
+customer2327,estável
+customer2328,histórico insuficiente
+customer2329,crescente
+customer233,estável
+customer2330,crescente
+customer2331,decrescente
+customer2332,histórico insuficiente
+customer2333,decrescente
+customer2334,estável
+customer2335,histórico insuficiente
+customer2336,estável
+customer2337,histórico insuficiente
+customer2338,histórico insuficiente
+customer2339,decrescente
+customer234,estável
+customer2340,estável
+customer2341,crescente
+customer2342,estável
+customer2343,estável
+customer2344,estável
+customer2345,decrescente
+customer2346,histórico insuficiente
+customer2347,crescente
+customer2348,estável
+customer2349,crescente
+customer235,decrescente
+customer2350,histórico insuficiente
+customer2351,decrescente
+customer2352,estável
+customer2353,histórico insuficiente
+customer2354,histórico insuficiente
+customer2355,estável
+customer2356,estável
+customer2357,crescente
+customer2358,estável
+customer2359,estável
+customer236,crescente
+customer2360,decrescente
+customer2361,histórico insuficiente
+customer2362,histórico insuficiente
+customer2363,decrescente
+customer2364,estável
+customer2365,estável
+customer2366,estável
+customer2367,histórico insuficiente
+customer2368,histórico insuficiente
+customer2369,estável
+customer237,crescente
+customer2370,histórico insuficiente
+customer2371,estável
+customer2372,histórico insuficiente
+customer2373,estável
+customer2374,estável
+customer2375,histórico insuficiente
+customer2376,histórico insuficiente
+customer2377,decrescente
+customer2378,estável
+customer2379,histórico insuficiente
+customer238,estável
+customer2380,histórico insuficiente
+customer2381,histórico insuficiente
+customer2382,estável
+customer2383,estável
+customer2384,histórico insuficiente
+customer2385,crescente
+customer2386,histórico insuficiente
+customer2387,histórico insuficiente
+customer2388,crescente
+customer2389,estável
+customer239,crescente
+customer2390,estável
+customer2391,crescente
+customer2392,histórico insuficiente
+customer2393,estável
+customer2394,estável
+customer2395,histórico insuficiente
+customer2396,histórico insuficiente
+customer2397,estável
+customer2398,histórico insuficiente
+customer2399,histórico insuficiente
+customer24,estável
+customer240,estável
+customer2400,histórico insuficiente
+customer2401,histórico insuficiente
+customer2402,decrescente
+customer2403,estável
+customer2404,estável
+customer2405,estável
+customer2406,histórico insuficiente
+customer2407,estável
+customer2408,estável
+customer2409,estável
+customer241,estável
+customer2410,histórico insuficiente
+customer2411,crescente
+customer2412,estável
+customer2413,histórico insuficiente
+customer2414,estável
+customer2415,estável
+customer2416,histórico insuficiente
+customer2417,decrescente
+customer2418,histórico insuficiente
+customer2419,histórico insuficiente
+customer242,decrescente
+customer2420,crescente
+customer2421,estável
+customer2422,decrescente
+customer2423,crescente
+customer2424,estável
+customer2425,estável
+customer2426,crescente
+customer2427,histórico insuficiente
+customer2428,histórico insuficiente
+customer2429,histórico insuficiente
+customer243,estável
+customer2430,histórico insuficiente
+customer2431,estável
+customer2432,estável
+customer2433,histórico insuficiente
+customer2434,estável
+customer2435,histórico insuficiente
+customer2436,estável
+customer2437,histórico insuficiente
+customer2438,estável
+customer2439,estável
+customer244,estável
+customer2440,estável
+customer2441,histórico insuficiente
+customer2442,crescente
+customer2443,estável
+customer2444,crescente
+customer2445,histórico insuficiente
+customer2446,sem depósito aprovado
+customer2447,histórico insuficiente
+customer2448,histórico insuficiente
+customer2449,crescente
+customer245,estável
+customer2450,histórico insuficiente
+customer2451,estável
+customer2452,crescente
+customer2453,histórico insuficiente
+customer2454,estável
+customer2455,histórico insuficiente
+customer2456,estável
+customer2457,estável
+customer2458,histórico insuficiente
+customer2459,histórico insuficiente
+customer246,estável
+customer2460,decrescente
+customer2461,crescente
+customer2462,estável
+customer2463,decrescente
+customer2464,histórico insuficiente
+customer2465,estável
+customer2466,decrescente
+customer2467,histórico insuficiente
+customer2468,crescente
+customer2469,estável
+customer247,decrescente
+customer2470,crescente
+customer2471,histórico insuficiente
+customer2472,estável
+customer2473,decrescente
+customer2474,estável
+customer2475,estável
+customer2476,estável
+customer2477,estável
+customer2478,histórico insuficiente
+customer2479,estável
+customer248,estável
+customer2480,decrescente
+customer2481,estável
+customer2482,crescente
+customer2483,crescente
+customer2484,estável
+customer2485,estável
+customer2486,crescente
+customer2487,histórico insuficiente
+customer2488,histórico insuficiente
+customer2489,histórico insuficiente
+customer249,estável
+customer2490,histórico insuficiente
+customer2491,crescente
+customer2492,histórico insuficiente
+customer2493,histórico insuficiente
+customer2494,estável
+customer2495,crescente
+customer2496,crescente
+customer2497,estável
+customer2498,estável
+customer2499,decrescente
+customer25,estável
+customer250,crescente
+customer2500,estável
+customer2501,histórico insuficiente
+customer2502,estável
+customer2503,histórico insuficiente
+customer2504,estável
+customer2505,histórico insuficiente
+customer2506,histórico insuficiente
+customer2507,estável
+customer2508,estável
+customer2509,estável
+customer251,histórico insuficiente
+customer2510,estável
+customer2511,estável
+customer2512,crescente
+customer2513,crescente
+customer2514,crescente
+customer2515,estável
+customer2516,crescente
+customer2517,histórico insuficiente
+customer2518,histórico insuficiente
+customer2519,estável
+customer252,estável
+customer2520,estável
+customer2521,histórico insuficiente
+customer2522,estável
+customer2523,histórico insuficiente
+customer2524,histórico insuficiente
+customer2525,crescente
+customer2526,estável
+customer2527,histórico insuficiente
+customer2528,histórico insuficiente
+customer2529,estável
+customer253,estável
+customer2530,estável
+customer2531,histórico insuficiente
+customer2532,histórico insuficiente
+customer2533,histórico insuficiente
+customer2534,crescente
+customer2535,crescente
+customer2536,histórico insuficiente
+customer2537,estável
+customer2538,estável
+customer2539,estável
+customer254,crescente
+customer2540,histórico insuficiente
+customer2541,estável
+customer2542,histórico insuficiente
+customer2543,estável
+customer2544,histórico insuficiente
+customer2545,crescente
+customer2546,estável
+customer2547,decrescente
+customer2548,histórico insuficiente
+customer2549,decrescente
+customer255,crescente
+customer2550,histórico insuficiente
+customer2551,crescente
+customer2552,decrescente
+customer2553,crescente
+customer2554,crescente
+customer2555,crescente
+customer2556,histórico insuficiente
+customer2557,estável
+customer2558,decrescente
+customer2559,crescente
+customer256,estável
+customer2560,crescente
+customer2561,estável
+customer2562,histórico insuficiente
+customer2563,histórico insuficiente
+customer2564,histórico insuficiente
+customer2565,decrescente
+customer2566,crescente
+customer2567,estável
+customer2568,estável
+customer2569,decrescente
+customer257,decrescente
+customer2570,estável
+customer2571,decrescente
+customer2572,decrescente
+customer2573,decrescente
+customer2574,estável
+customer2575,estável
+customer2576,histórico insuficiente
+customer2577,histórico insuficiente
+customer2578,histórico insuficiente
+customer2579,decrescente
+customer258,estável
+customer2580,histórico insuficiente
+customer2581,estável
+customer2582,histórico insuficiente
+customer2583,histórico insuficiente
+customer2584,crescente
+customer2585,crescente
+customer2586,histórico insuficiente
+customer2587,estável
+customer2588,decrescente
+customer2589,decrescente
+customer259,estável
+customer2590,estável
+customer2591,estável
+customer2592,crescente
+customer2593,crescente
+customer2594,histórico insuficiente
+customer2595,histórico insuficiente
+customer2596,crescente
+customer2597,estável
+customer2598,estável
+customer2599,histórico insuficiente
+customer26,estável
+customer260,crescente
+customer2600,histórico insuficiente
+customer2601,histórico insuficiente
+customer2602,crescente
+customer2603,estável
+customer2604,estável
+customer2605,decrescente
+customer2606,estável
+customer2607,crescente
+customer2608,histórico insuficiente
+customer2609,estável
+customer261,decrescente
+customer2610,crescente
+customer2611,estável
+customer2612,crescente
+customer2613,crescente
+customer2614,crescente
+customer2615,crescente
+customer2616,crescente
+customer2617,estável
+customer2618,histórico insuficiente
+customer2619,estável
+customer262,estável
+customer2620,histórico insuficiente
+customer2621,histórico insuficiente
+customer2622,histórico insuficiente
+customer2623,estável
+customer2624,crescente
+customer2625,estável
+customer2626,histórico insuficiente
+customer2627,estável
+customer2628,decrescente
+customer2629,histórico insuficiente
+customer263,estável
+customer2630,decrescente
+customer2631,crescente
+customer2632,histórico insuficiente
+customer2633,histórico insuficiente
+customer2634,histórico insuficiente
+customer2635,histórico insuficiente
+customer2636,estável
+customer2637,decrescente
+customer2638,crescente
+customer2639,estável
+customer264,decrescente
+customer2640,estável
+customer2641,histórico insuficiente
+customer2642,crescente
+customer2643,decrescente
+customer2644,histórico insuficiente
+customer2645,estável
+customer2646,estável
+customer2647,histórico insuficiente
+customer2648,histórico insuficiente
+customer2649,estável
+customer265,estável
+customer2650,histórico insuficiente
+customer2651,histórico insuficiente
+customer2652,histórico insuficiente
+customer2653,histórico insuficiente
+customer2654,histórico insuficiente
+customer2655,histórico insuficiente
+customer2656,estável
+customer2657,crescente
+customer2658,estável
+customer2659,histórico insuficiente
+customer266,crescente
+customer2660,histórico insuficiente
+customer2661,estável
+customer2662,histórico insuficiente
+customer2663,estável
+customer2664,histórico insuficiente
+customer2665,decrescente
+customer2666,histórico insuficiente
+customer2667,histórico insuficiente
+customer2668,estável
+customer2669,estável
+customer267,crescente
+customer2670,estável
+customer2671,estável
+customer2672,estável
+customer2673,estável
+customer2674,histórico insuficiente
+customer2675,estável
+customer2676,histórico insuficiente
+customer2677,histórico insuficiente
+customer2678,estável
+customer2679,estável
+customer268,crescente
+customer2680,histórico insuficiente
+customer2681,histórico insuficiente
+customer2682,histórico insuficiente
+customer2683,decrescente
+customer2684,histórico insuficiente
+customer2685,estável
+customer2686,histórico insuficiente
+customer2687,decrescente
+customer2688,estável
+customer2689,estável
+customer269,estável
+customer2690,crescente
+customer2691,estável
+customer2692,estável
+customer2693,histórico insuficiente
+customer2694,decrescente
+customer2695,histórico insuficiente
+customer2696,histórico insuficiente
+customer2697,estável
+customer2698,histórico insuficiente
+customer2699,histórico insuficiente
+customer27,estável
+customer270,decrescente
+customer2700,histórico insuficiente
+customer2701,histórico insuficiente
+customer2702,decrescente
+customer2703,estável
+customer2704,histórico insuficiente
+customer2705,histórico insuficiente
+customer2706,histórico insuficiente
+customer2707,decrescente
+customer2708,estável
+customer2709,histórico insuficiente
+customer271,histórico insuficiente
+customer2710,crescente
+customer2711,crescente
+customer2712,histórico insuficiente
+customer2713,crescente
+customer2714,decrescente
+customer2715,decrescente
+customer2716,decrescente
+customer2717,histórico insuficiente
+customer2718,estável
+customer2719,estável
+customer272,estável
+customer2720,estável
+customer2721,estável
+customer2722,histórico insuficiente
+customer2723,crescente
+customer2724,estável
+customer2725,estável
+customer2726,estável
+customer2727,histórico insuficiente
+customer2728,histórico insuficiente
+customer2729,histórico insuficiente
+customer273,estável
+customer2730,histórico insuficiente
+customer2731,histórico insuficiente
+customer2732,decrescente
+customer2733,crescente
+customer2734,histórico insuficiente
+customer2735,crescente
+customer2736,estável
+customer2737,crescente
+customer2738,histórico insuficiente
+customer2739,estável
+customer274,estável
+customer2740,histórico insuficiente
+customer2741,estável
+customer2742,estável
+customer2743,crescente
+customer2744,histórico insuficiente
+customer2745,crescente
+customer2746,decrescente
+customer2747,estável
+customer2748,histórico insuficiente
+customer2749,estável
+customer275,estável
+customer2750,histórico insuficiente
+customer2751,estável
+customer2752,histórico insuficiente
+customer2753,decrescente
+customer2754,histórico insuficiente
+customer2755,estável
+customer2756,estável
+customer2757,histórico insuficiente
+customer2758,histórico insuficiente
+customer2759,crescente
+customer276,estável
+customer2760,histórico insuficiente
+customer2761,histórico insuficiente
+customer2762,estável
+customer2763,histórico insuficiente
+customer2764,histórico insuficiente
+customer2765,estável
+customer2766,histórico insuficiente
+customer2767,estável
+customer2768,histórico insuficiente
+customer2769,histórico insuficiente
+customer277,crescente
+customer2770,histórico insuficiente
+customer2771,histórico insuficiente
+customer2772,estável
+customer2773,estável
+customer2774,estável
+customer2775,histórico insuficiente
+customer2776,decrescente
+customer2777,histórico insuficiente
+customer2778,histórico insuficiente
+customer2779,histórico insuficiente
+customer278,estável
+customer2780,crescente
+customer2781,decrescente
+customer2782,crescente
+customer2783,crescente
+customer2784,histórico insuficiente
+customer2785,estável
+customer2786,histórico insuficiente
+customer2787,histórico insuficiente
+customer2788,decrescente
+customer2789,estável
+customer279,estável
+customer2790,histórico insuficiente
+customer2791,crescente
+customer2792,histórico insuficiente
+customer2793,decrescente
+customer2794,crescente
+customer2795,crescente
+customer2796,crescente
+customer2797,crescente
+customer2798,estável
+customer2799,crescente
+customer28,estável
+customer280,estável
+customer2800,estável
+customer2801,histórico insuficiente
+customer2802,histórico insuficiente
+customer2803,estável
+customer2804,estável
+customer2805,histórico insuficiente
+customer2806,histórico insuficiente
+customer2807,histórico insuficiente
+customer2808,decrescente
+customer2809,histórico insuficiente
+customer281,estável
+customer2810,histórico insuficiente
+customer2811,histórico insuficiente
+customer2812,crescente
+customer2813,histórico insuficiente
+customer2814,crescente
+customer2815,histórico insuficiente
+customer2816,estável
+customer2817,crescente
+customer2818,histórico insuficiente
+customer2819,estável
+customer282,crescente
+customer2820,histórico insuficiente
+customer2821,estável
+customer2822,estável
+customer2823,histórico insuficiente
+customer2824,histórico insuficiente
+customer2825,histórico insuficiente
+customer2826,histórico insuficiente
+customer2827,estável
+customer2828,estável
+customer2829,histórico insuficiente
+customer283,crescente
+customer2830,crescente
+customer2831,decrescente
+customer2832,histórico insuficiente
+customer2833,estável
+customer2834,estável
+customer2835,crescente
+customer2836,histórico insuficiente
+customer2837,estável
+customer2838,crescente
+customer2839,histórico insuficiente
+customer284,estável
+customer2840,estável
+customer2841,histórico insuficiente
+customer2842,crescente
+customer2843,histórico insuficiente
+customer2844,histórico insuficiente
+customer2845,histórico insuficiente
+customer2846,histórico insuficiente
+customer2847,estável
+customer2848,crescente
+customer2849,histórico insuficiente
+customer285,estável
+customer2850,decrescente
+customer2851,decrescente
+customer2852,estável
+customer2853,histórico insuficiente
+customer2854,crescente
+customer2855,histórico insuficiente
+customer2856,crescente
+customer2857,histórico insuficiente
+customer2858,estável
+customer2859,histórico insuficiente
+customer286,estável
+customer2860,histórico insuficiente
+customer2861,histórico insuficiente
+customer2862,estável
+customer2863,decrescente
+customer2864,crescente
+customer2865,histórico insuficiente
+customer2866,histórico insuficiente
+customer2867,estável
+customer2868,estável
+customer2869,histórico insuficiente
+customer287,estável
+customer2870,histórico insuficiente
+customer2871,estável
+customer2872,histórico insuficiente
+customer2873,histórico insuficiente
+customer2874,histórico insuficiente
+customer2875,estável
+customer2876,crescente
+customer2877,crescente
+customer2878,histórico insuficiente
+customer2879,histórico insuficiente
+customer288,crescente
+customer2880,histórico insuficiente
+customer2881,histórico insuficiente
+customer2882,histórico insuficiente
+customer2883,estável
+customer2884,histórico insuficiente
+customer2885,estável
+customer2886,histórico insuficiente
+customer2887,histórico insuficiente
+customer2888,histórico insuficiente
+customer2889,histórico insuficiente
+customer289,estável
+customer2890,histórico insuficiente
+customer2891,estável
+customer2892,histórico insuficiente
+customer2893,histórico insuficiente
+customer2894,histórico insuficiente
+customer2895,crescente
+customer2896,crescente
+customer2897,decrescente
+customer2898,histórico insuficiente
+customer2899,crescente
+customer29,estável
+customer290,estável
+customer2900,estável
+customer2901,crescente
+customer2902,crescente
+customer2903,estável
+customer2904,estável
+customer2905,estável
+customer2906,histórico insuficiente
+customer2907,estável
+customer2908,decrescente
+customer2909,histórico insuficiente
+customer291,histórico insuficiente
+customer2910,crescente
+customer2911,histórico insuficiente
+customer2912,histórico insuficiente
+customer2913,histórico insuficiente
+customer2914,histórico insuficiente
+customer2915,histórico insuficiente
+customer2916,histórico insuficiente
+customer2917,decrescente
+customer2918,histórico insuficiente
+customer2919,histórico insuficiente
+customer292,crescente
+customer2920,estável
+customer2921,histórico insuficiente
+customer2922,histórico insuficiente
+customer2923,decrescente
+customer2924,histórico insuficiente
+customer2925,estável
+customer2926,histórico insuficiente
+customer2927,estável
+customer2928,estável
+customer2929,histórico insuficiente
+customer293,estável
+customer2930,crescente
+customer2931,estável
+customer2932,estável
+customer2933,estável
+customer2934,histórico insuficiente
+customer2935,estável
+customer2936,histórico insuficiente
+customer2937,histórico insuficiente
+customer2938,estável
+customer2939,estável
+customer294,decrescente
+customer2940,estável
+customer2941,estável
+customer2942,estável
+customer2943,histórico insuficiente
+customer2944,histórico insuficiente
+customer2945,estável
+customer2946,estável
+customer2947,crescente
+customer2948,histórico insuficiente
+customer2949,histórico insuficiente
+customer295,estável
+customer2950,decrescente
+customer2951,decrescente
+customer2952,histórico insuficiente
+customer2953,decrescente
+customer2954,histórico insuficiente
+customer2955,histórico insuficiente
+customer2956,histórico insuficiente
+customer2957,decrescente
+customer2958,decrescente
+customer2959,histórico insuficiente
+customer296,estável
+customer2960,histórico insuficiente
+customer2961,histórico insuficiente
+customer2962,crescente
+customer2963,histórico insuficiente
+customer2964,histórico insuficiente
+customer2965,decrescente
+customer2966,histórico insuficiente
+customer2967,estável
+customer2968,histórico insuficiente
+customer2969,decrescente
+customer297,estável
+customer2970,histórico insuficiente
+customer2971,histórico insuficiente
+customer2972,estável
+customer2973,histórico insuficiente
+customer2974,histórico insuficiente
+customer2975,histórico insuficiente
+customer2976,crescente
+customer2977,decrescente
+customer2978,histórico insuficiente
+customer2979,estável
+customer298,estável
+customer2980,histórico insuficiente
+customer2981,decrescente
+customer2982,histórico insuficiente
+customer2983,histórico insuficiente
+customer2984,histórico insuficiente
+customer2985,histórico insuficiente
+customer2986,histórico insuficiente
+customer2987,estável
+customer2988,decrescente
+customer2989,histórico insuficiente
+customer299,decrescente
+customer2990,histórico insuficiente
+customer2991,estável
+customer2992,histórico insuficiente
+customer2993,histórico insuficiente
+customer2994,histórico insuficiente
+customer2995,estável
+customer2996,crescente
+customer2997,estável
+customer2998,crescente
+customer2999,decrescente
+customer3,estável
+customer30,decrescente
+customer300,crescente
+customer3000,crescente
+customer3001,decrescente
+customer3002,histórico insuficiente
+customer3003,histórico insuficiente
+customer3004,histórico insuficiente
+customer3005,estável
+customer3006,crescente
+customer3007,estável
+customer3008,estável
+customer3009,crescente
+customer301,estável
+customer3010,histórico insuficiente
+customer3011,estável
+customer3012,crescente
+customer3013,crescente
+customer3014,decrescente
+customer3015,histórico insuficiente
+customer3016,estável
+customer3017,estável
+customer3018,estável
+customer3019,estável
+customer302,crescente
+customer3020,histórico insuficiente
+customer3021,histórico insuficiente
+customer3022,decrescente
+customer3023,decrescente
+customer3024,estável
+customer3025,estável
+customer3026,estável
+customer3027,estável
+customer3028,estável
+customer3029,crescente
+customer303,decrescente
+customer3030,crescente
+customer3031,estável
+customer3032,crescente
+customer3033,crescente
+customer3034,crescente
+customer3035,histórico insuficiente
+customer3036,crescente
+customer3037,estável
+customer3038,estável
+customer3039,estável
+customer304,estável
+customer3040,crescente
+customer3041,crescente
+customer3042,histórico insuficiente
+customer3043,estável
+customer3044,estável
+customer3045,histórico insuficiente
+customer3046,histórico insuficiente
+customer3047,histórico insuficiente
+customer3048,estável
+customer3049,estável
+customer305,estável
+customer3050,histórico insuficiente
+customer3051,estável
+customer3052,histórico insuficiente
+customer3053,histórico insuficiente
+customer3054,estável
+customer3055,histórico insuficiente
+customer3056,crescente
+customer3057,histórico insuficiente
+customer3058,crescente
+customer3059,estável
+customer306,crescente
+customer3060,decrescente
+customer3061,estável
+customer3062,histórico insuficiente
+customer3063,estável
+customer3064,histórico insuficiente
+customer3065,estável
+customer3066,estável
+customer3067,histórico insuficiente
+customer3068,estável
+customer3069,estável
+customer307,decrescente
+customer3070,histórico insuficiente
+customer3071,crescente
+customer3072,histórico insuficiente
+customer3073,decrescente
+customer3074,histórico insuficiente
+customer3075,estável
+customer3076,estável
+customer3077,estável
+customer3078,histórico insuficiente
+customer3079,histórico insuficiente
+customer308,estável
+customer3080,histórico insuficiente
+customer3081,histórico insuficiente
+customer3082,histórico insuficiente
+customer3083,estável
+customer3084,crescente
+customer3085,decrescente
+customer3086,histórico insuficiente
+customer3087,histórico insuficiente
+customer3088,histórico insuficiente
+customer3089,estável
+customer309,estável
+customer3090,estável
+customer3091,estável
+customer3092,estável
+customer3093,crescente
+customer3094,histórico insuficiente
+customer3095,histórico insuficiente
+customer3096,histórico insuficiente
+customer3097,histórico insuficiente
+customer3098,estável
+customer3099,histórico insuficiente
+customer31,estável
+customer310,histórico insuficiente
+customer3100,estável
+customer3101,histórico insuficiente
+customer3102,crescente
+customer3103,estável
+customer3104,histórico insuficiente
+customer3105,crescente
+customer3106,decrescente
+customer3107,histórico insuficiente
+customer3108,crescente
+customer3109,estável
+customer311,estável
+customer3110,estável
+customer3111,histórico insuficiente
+customer3112,crescente
+customer3113,histórico insuficiente
+customer3114,crescente
+customer3115,histórico insuficiente
+customer3116,crescente
+customer3117,estável
+customer3118,histórico insuficiente
+customer3119,estável
+customer312,estável
+customer3120,histórico insuficiente
+customer3121,histórico insuficiente
+customer3122,histórico insuficiente
+customer3123,estável
+customer3124,histórico insuficiente
+customer3125,estável
+customer3126,histórico insuficiente
+customer3127,histórico insuficiente
+customer3128,histórico insuficiente
+customer3129,crescente
+customer313,crescente
+customer3130,histórico insuficiente
+customer3131,crescente
+customer3132,decrescente
+customer3133,histórico insuficiente
+customer3134,estável
+customer3135,estável
+customer3136,estável
+customer3137,crescente
+customer3138,histórico insuficiente
+customer3139,histórico insuficiente
+customer314,estável
+customer3140,histórico insuficiente
+customer3141,estável
+customer3142,histórico insuficiente
+customer3143,estável
+customer3144,estável
+customer3145,histórico insuficiente
+customer3146,histórico insuficiente
+customer3147,estável
+customer3148,histórico insuficiente
+customer3149,histórico insuficiente
+customer315,estável
+customer3150,estável
+customer3151,histórico insuficiente
+customer3152,estável
+customer3153,estável
+customer3154,histórico insuficiente
+customer3155,histórico insuficiente
+customer3156,crescente
+customer3157,histórico insuficiente
+customer3158,crescente
+customer3159,histórico insuficiente
+customer316,estável
+customer3160,histórico insuficiente
+customer3161,histórico insuficiente
+customer3162,histórico insuficiente
+customer3163,histórico insuficiente
+customer3164,histórico insuficiente
+customer3165,estável
+customer3166,histórico insuficiente
+customer3167,histórico insuficiente
+customer3168,crescente
+customer3169,histórico insuficiente
+customer317,estável
+customer3170,estável
+customer3171,histórico insuficiente
+customer3172,histórico insuficiente
+customer3173,histórico insuficiente
+customer3174,crescente
+customer3175,histórico insuficiente
+customer3176,histórico insuficiente
+customer3177,crescente
+customer3178,crescente
+customer3179,estável
+customer318,estável
+customer3180,estável
+customer3181,histórico insuficiente
+customer3182,histórico insuficiente
+customer3183,crescente
+customer3184,crescente
+customer3185,histórico insuficiente
+customer3186,estável
+customer3187,estável
+customer3188,estável
+customer3189,histórico insuficiente
+customer319,histórico insuficiente
+customer3190,histórico insuficiente
+customer3191,histórico insuficiente
+customer3192,estável
+customer3193,estável
+customer3194,histórico insuficiente
+customer3195,crescente
+customer3196,histórico insuficiente
+customer3197,estável
+customer3198,estável
+customer3199,histórico insuficiente
+customer32,decrescente
+customer320,decrescente
+customer3200,estável
+customer3201,crescente
+customer3202,histórico insuficiente
+customer3203,estável
+customer3204,estável
+customer3205,estável
+customer3206,estável
+customer3207,estável
+customer3208,histórico insuficiente
+customer3209,histórico insuficiente
+customer321,decrescente
+customer3210,histórico insuficiente
+customer3211,histórico insuficiente
+customer3212,histórico insuficiente
+customer3213,histórico insuficiente
+customer3214,estável
+customer3215,histórico insuficiente
+customer3216,histórico insuficiente
+customer3217,estável
+customer3218,histórico insuficiente
+customer3219,histórico insuficiente
+customer322,crescente
+customer3220,crescente
+customer3221,histórico insuficiente
+customer3222,histórico insuficiente
+customer3223,histórico insuficiente
+customer3224,histórico insuficiente
+customer3225,histórico insuficiente
+customer3226,histórico insuficiente
+customer3227,crescente
+customer3228,histórico insuficiente
+customer3229,crescente
+customer323,crescente
+customer3230,histórico insuficiente
+customer3231,histórico insuficiente
+customer3232,estável
+customer3233,crescente
+customer3234,histórico insuficiente
+customer3235,histórico insuficiente
+customer3236,crescente
+customer3237,histórico insuficiente
+customer3238,histórico insuficiente
+customer3239,estável
+customer324,estável
+customer3240,histórico insuficiente
+customer3241,estável
+customer3242,histórico insuficiente
+customer3243,histórico insuficiente
+customer3244,crescente
+customer3245,histórico insuficiente
+customer3246,crescente
+customer3247,histórico insuficiente
+customer3248,histórico insuficiente
+customer3249,estável
+customer325,estável
+customer3250,estável
+customer3251,histórico insuficiente
+customer3252,crescente
+customer3253,histórico insuficiente
+customer3254,decrescente
+customer3255,estável
+customer3256,histórico insuficiente
+customer3257,histórico insuficiente
+customer3258,estável
+customer3259,estável
+customer326,estável
+customer3260,estável
+customer3261,histórico insuficiente
+customer3262,estável
+customer3263,histórico insuficiente
+customer3264,estável
+customer3265,decrescente
+customer3266,estável
+customer3267,crescente
+customer3268,histórico insuficiente
+customer3269,decrescente
+customer327,estável
+customer3270,estável
+customer3271,crescente
+customer3272,histórico insuficiente
+customer3273,histórico insuficiente
+customer3274,histórico insuficiente
+customer3275,histórico insuficiente
+customer3276,crescente
+customer3277,histórico insuficiente
+customer3278,estável
+customer3279,histórico insuficiente
+customer328,estável
+customer3280,histórico insuficiente
+customer3281,histórico insuficiente
+customer3282,estável
+customer3283,histórico insuficiente
+customer3284,crescente
+customer3285,estável
+customer3286,histórico insuficiente
+customer3287,histórico insuficiente
+customer3288,estável
+customer3289,histórico insuficiente
+customer329,estável
+customer3290,histórico insuficiente
+customer3291,crescente
+customer3292,histórico insuficiente
+customer3293,estável
+customer3294,estável
+customer3295,estável
+customer3296,histórico insuficiente
+customer3297,histórico insuficiente
+customer3298,histórico insuficiente
+customer3299,estável
+customer33,crescente
+customer330,estável
+customer3300,crescente
+customer3301,estável
+customer3302,histórico insuficiente
+customer3303,histórico insuficiente
+customer3304,estável
+customer3305,crescente
+customer3306,estável
+customer3307,histórico insuficiente
+customer3308,estável
+customer3309,histórico insuficiente
+customer331,estável
+customer3310,histórico insuficiente
+customer3311,histórico insuficiente
+customer3312,decrescente
+customer3313,histórico insuficiente
+customer3314,crescente
+customer3315,histórico insuficiente
+customer3316,estável
+customer3317,histórico insuficiente
+customer3318,histórico insuficiente
+customer3319,estável
+customer332,decrescente
+customer3320,histórico insuficiente
+customer3321,histórico insuficiente
+customer3322,crescente
+customer3323,histórico insuficiente
+customer3324,crescente
+customer3325,histórico insuficiente
+customer3326,crescente
+customer3327,histórico insuficiente
+customer3328,histórico insuficiente
+customer3329,histórico insuficiente
+customer333,crescente
+customer3330,histórico insuficiente
+customer3331,estável
+customer3332,crescente
+customer3333,estável
+customer3334,histórico insuficiente
+customer3335,estável
+customer3336,histórico insuficiente
+customer3337,estável
+customer3338,histórico insuficiente
+customer3339,estável
+customer334,estável
+customer3340,estável
+customer3341,crescente
+customer3342,histórico insuficiente
+customer3343,estável
+customer3344,estável
+customer3345,estável
+customer3346,estável
+customer3347,estável
+customer3348,histórico insuficiente
+customer3349,estável
+customer335,estável
+customer3350,estável
+customer3351,estável
+customer3352,histórico insuficiente
+customer3353,histórico insuficiente
+customer3354,histórico insuficiente
+customer3355,decrescente
+customer3356,histórico insuficiente
+customer3357,estável
+customer3358,crescente
+customer3359,estável
+customer336,crescente
+customer3360,histórico insuficiente
+customer3361,crescente
+customer3362,histórico insuficiente
+customer3363,histórico insuficiente
+customer3364,histórico insuficiente
+customer3365,histórico insuficiente
+customer3366,crescente
+customer3367,histórico insuficiente
+customer3368,histórico insuficiente
+customer3369,crescente
+customer337,decrescente
+customer3370,estável
+customer3371,histórico insuficiente
+customer3372,histórico insuficiente
+customer3373,estável
+customer3374,histórico insuficiente
+customer3375,histórico insuficiente
+customer3376,crescente
+customer3377,crescente
+customer3378,histórico insuficiente
+customer3379,crescente
+customer338,estável
+customer3380,histórico insuficiente
+customer3381,estável
+customer3382,histórico insuficiente
+customer3383,histórico insuficiente
+customer3384,histórico insuficiente
+customer3385,histórico insuficiente
+customer3386,histórico insuficiente
+customer3387,histórico insuficiente
+customer3388,histórico insuficiente
+customer3389,histórico insuficiente
+customer339,estável
+customer3390,estável
+customer3391,estável
+customer3392,crescente
+customer3393,estável
+customer3394,histórico insuficiente
+customer3395,estável
+customer3396,estável
+customer3397,estável
+customer3398,estável
+customer3399,estável
+customer34,estável
+customer340,estável
+customer3400,estável
+customer3401,histórico insuficiente
+customer3402,estável
+customer3403,histórico insuficiente
+customer3404,estável
+customer3405,histórico insuficiente
+customer3406,histórico insuficiente
+customer3407,histórico insuficiente
+customer3408,histórico insuficiente
+customer3409,histórico insuficiente
+customer341,crescente
+customer3410,decrescente
+customer3411,histórico insuficiente
+customer3412,histórico insuficiente
+customer3413,estável
+customer3414,histórico insuficiente
+customer3415,histórico insuficiente
+customer3416,histórico insuficiente
+customer3417,histórico insuficiente
+customer3418,estável
+customer3419,histórico insuficiente
+customer342,crescente
+customer3420,histórico insuficiente
+customer3421,crescente
+customer3422,estável
+customer3423,histórico insuficiente
+customer3424,histórico insuficiente
+customer3425,histórico insuficiente
+customer3426,crescente
+customer3427,histórico insuficiente
+customer3428,estável
+customer3429,histórico insuficiente
+customer343,estável
+customer3430,histórico insuficiente
+customer3431,crescente
+customer3432,histórico insuficiente
+customer3433,estável
+customer3434,decrescente
+customer3435,histórico insuficiente
+customer3436,estável
+customer3437,histórico insuficiente
+customer3438,estável
+customer3439,histórico insuficiente
+customer344,decrescente
+customer3440,estável
+customer3441,estável
+customer3442,estável
+customer3443,estável
+customer3444,crescente
+customer3445,estável
+customer3446,histórico insuficiente
+customer3447,histórico insuficiente
+customer3448,histórico insuficiente
+customer3449,estável
+customer345,crescente
+customer3450,crescente
+customer3451,estável
+customer3452,histórico insuficiente
+customer3453,estável
+customer3454,histórico insuficiente
+customer3455,estável
+customer3456,estável
+customer3457,estável
+customer3458,histórico insuficiente
+customer3459,histórico insuficiente
+customer346,histórico insuficiente
+customer3460,histórico insuficiente
+customer3461,histórico insuficiente
+customer3462,estável
+customer3463,histórico insuficiente
+customer3464,estável
+customer3465,estável
+customer3466,histórico insuficiente
+customer3467,histórico insuficiente
+customer3468,crescente
+customer3469,histórico insuficiente
+customer347,estável
+customer3470,crescente
+customer3471,decrescente
+customer3472,histórico insuficiente
+customer3473,histórico insuficiente
+customer3474,histórico insuficiente
+customer3475,decrescente
+customer3476,histórico insuficiente
+customer3477,histórico insuficiente
+customer3478,crescente
+customer3479,histórico insuficiente
+customer348,estável
+customer3480,histórico insuficiente
+customer3481,histórico insuficiente
+customer3482,histórico insuficiente
+customer3483,histórico insuficiente
+customer3484,estável
+customer3485,histórico insuficiente
+customer3486,crescente
+customer3487,histórico insuficiente
+customer3488,histórico insuficiente
+customer3489,histórico insuficiente
+customer349,crescente
+customer3490,histórico insuficiente
+customer3491,decrescente
+customer3492,estável
+customer3493,histórico insuficiente
+customer3494,histórico insuficiente
+customer3495,estável
+customer3496,histórico insuficiente
+customer3497,histórico insuficiente
+customer3498,estável
+customer3499,histórico insuficiente
+customer35,crescente
+customer350,estável
+customer3500,histórico insuficiente
+customer3501,crescente
+customer3502,histórico insuficiente
+customer3503,crescente
+customer3504,estável
+customer3505,histórico insuficiente
+customer3506,histórico insuficiente
+customer3507,crescente
+customer3508,histórico insuficiente
+customer3509,histórico insuficiente
+customer351,decrescente
+customer3510,histórico insuficiente
+customer3511,histórico insuficiente
+customer3512,histórico insuficiente
+customer3513,histórico insuficiente
+customer3514,histórico insuficiente
+customer3515,decrescente
+customer3516,decrescente
+customer3517,histórico insuficiente
+customer3518,histórico insuficiente
+customer3519,histórico insuficiente
+customer352,crescente
+customer3520,histórico insuficiente
+customer3521,histórico insuficiente
+customer3522,histórico insuficiente
+customer3523,estável
+customer3524,histórico insuficiente
+customer3525,histórico insuficiente
+customer3526,histórico insuficiente
+customer3527,histórico insuficiente
+customer3528,estável
+customer3529,estável
+customer353,estável
+customer3530,histórico insuficiente
+customer3531,crescente
+customer3532,estável
+customer3533,histórico insuficiente
+customer3534,histórico insuficiente
+customer3535,estável
+customer3536,decrescente
+customer3537,histórico insuficiente
+customer3538,estável
+customer3539,estável
+customer354,histórico insuficiente
+customer3540,histórico insuficiente
+customer3541,histórico insuficiente
+customer3542,histórico insuficiente
+customer3543,histórico insuficiente
+customer3544,estável
+customer3545,histórico insuficiente
+customer3546,histórico insuficiente
+customer3547,estável
+customer3548,histórico insuficiente
+customer3549,histórico insuficiente
+customer355,crescente
+customer3550,decrescente
+customer3551,histórico insuficiente
+customer3552,histórico insuficiente
+customer3553,histórico insuficiente
+customer3554,crescente
+customer3555,histórico insuficiente
+customer3556,estável
+customer3557,crescente
+customer3558,histórico insuficiente
+customer3559,estável
+customer356,histórico insuficiente
+customer3560,crescente
+customer3561,histórico insuficiente
+customer3562,crescente
+customer3563,histórico insuficiente
+customer3564,estável
+customer3565,estável
+customer3566,histórico insuficiente
+customer3567,histórico insuficiente
+customer3568,estável
+customer3569,estável
+customer357,estável
+customer3570,estável
+customer3571,histórico insuficiente
+customer3572,histórico insuficiente
+customer3573,crescente
+customer3574,histórico insuficiente
+customer3575,estável
+customer3576,crescente
+customer3577,estável
+customer3578,histórico insuficiente
+customer3579,histórico insuficiente
+customer358,decrescente
+customer3580,estável
+customer3581,estável
+customer3582,histórico insuficiente
+customer3583,histórico insuficiente
+customer3584,estável
+customer3585,histórico insuficiente
+customer3586,histórico insuficiente
+customer3587,sem depósito aprovado
+customer3588,histórico insuficiente
+customer3589,histórico insuficiente
+customer359,estável
+customer3590,crescente
+customer3591,histórico insuficiente
+customer3592,histórico insuficiente
+customer3593,histórico insuficiente
+customer3594,histórico insuficiente
+customer3595,estável
+customer3596,histórico insuficiente
+customer3597,histórico insuficiente
+customer3598,histórico insuficiente
+customer3599,estável
+customer36,decrescente
+customer360,crescente
+customer3600,estável
+customer3601,histórico insuficiente
+customer3602,histórico insuficiente
+customer3603,estável
+customer3604,crescente
+customer3605,sem depósito aprovado
+customer3606,histórico insuficiente
+customer3607,crescente
+customer3608,histórico insuficiente
+customer3609,crescente
+customer361,estável
+customer3610,histórico insuficiente
+customer3611,estável
+customer3612,histórico insuficiente
+customer3613,estável
+customer3614,histórico insuficiente
+customer3615,histórico insuficiente
+customer3616,histórico insuficiente
+customer3617,crescente
+customer3618,crescente
+customer3619,histórico insuficiente
+customer362,histórico insuficiente
+customer3620,crescente
+customer3621,estável
+customer3622,histórico insuficiente
+customer3623,histórico insuficiente
+customer3624,crescente
+customer3625,histórico insuficiente
+customer3626,histórico insuficiente
+customer3627,crescente
+customer3628,estável
+customer3629,crescente
+customer363,estável
+customer3630,estável
+customer3631,histórico insuficiente
+customer3632,histórico insuficiente
+customer3633,histórico insuficiente
+customer3634,histórico insuficiente
+customer3635,estável
+customer3636,estável
+customer3637,histórico insuficiente
+customer3638,crescente
+customer3639,crescente
+customer364,decrescente
+customer3640,estável
+customer3641,estável
+customer3642,crescente
+customer3643,histórico insuficiente
+customer3644,histórico insuficiente
+customer3645,histórico insuficiente
+customer3646,estável
+customer3647,estável
+customer3648,estável
+customer3649,histórico insuficiente
+customer365,estável
+customer3650,histórico insuficiente
+customer3651,histórico insuficiente
+customer3652,histórico insuficiente
+customer3653,estável
+customer3654,histórico insuficiente
+customer3655,histórico insuficiente
+customer3656,histórico insuficiente
+customer3657,decrescente
+customer3658,histórico insuficiente
+customer3659,estável
+customer366,estável
+customer3660,estável
+customer3661,estável
+customer3662,histórico insuficiente
+customer3663,crescente
+customer3664,estável
+customer3665,histórico insuficiente
+customer3666,histórico insuficiente
+customer3667,histórico insuficiente
+customer3668,histórico insuficiente
+customer3669,crescente
+customer367,decrescente
+customer3670,histórico insuficiente
+customer3671,decrescente
+customer3672,histórico insuficiente
+customer3673,histórico insuficiente
+customer3674,histórico insuficiente
+customer3675,histórico insuficiente
+customer3676,crescente
+customer3677,estável
+customer3678,crescente
+customer3679,histórico insuficiente
+customer368,estável
+customer3680,estável
+customer3681,estável
+customer3682,histórico insuficiente
+customer3683,histórico insuficiente
+customer3684,histórico insuficiente
+customer3685,histórico insuficiente
+customer3686,estável
+customer3687,histórico insuficiente
+customer3688,estável
+customer3689,histórico insuficiente
+customer369,estável
+customer3690,histórico insuficiente
+customer3691,estável
+customer3692,histórico insuficiente
+customer3693,histórico insuficiente
+customer3694,estável
+customer3695,histórico insuficiente
+customer3696,histórico insuficiente
+customer3697,estável
+customer3698,histórico insuficiente
+customer3699,histórico insuficiente
+customer37,estável
+customer370,estável
+customer3700,histórico insuficiente
+customer3701,histórico insuficiente
+customer3702,histórico insuficiente
+customer3703,estável
+customer3704,crescente
+customer3705,decrescente
+customer3706,estável
+customer3707,crescente
+customer3708,histórico insuficiente
+customer3709,estável
+customer371,crescente
+customer3710,crescente
+customer3711,decrescente
+customer3712,histórico insuficiente
+customer3713,crescente
+customer3714,histórico insuficiente
+customer3715,estável
+customer3716,crescente
+customer3717,histórico insuficiente
+customer3718,estável
+customer3719,histórico insuficiente
+customer372,estável
+customer3720,histórico insuficiente
+customer3721,histórico insuficiente
+customer3722,histórico insuficiente
+customer3723,histórico insuficiente
+customer3724,estável
+customer3725,estável
+customer3726,histórico insuficiente
+customer3727,histórico insuficiente
+customer3728,histórico insuficiente
+customer3729,histórico insuficiente
+customer373,estável
+customer3730,histórico insuficiente
+customer3731,estável
+customer3732,histórico insuficiente
+customer3733,histórico insuficiente
+customer3734,histórico insuficiente
+customer3735,estável
+customer3736,histórico insuficiente
+customer3737,histórico insuficiente
+customer3738,crescente
+customer3739,histórico insuficiente
+customer374,decrescente
+customer3740,histórico insuficiente
+customer3741,estável
+customer3742,decrescente
+customer3743,histórico insuficiente
+customer3744,crescente
+customer3745,histórico insuficiente
+customer3746,histórico insuficiente
+customer3747,histórico insuficiente
+customer3748,estável
+customer3749,estável
+customer375,estável
+customer3750,histórico insuficiente
+customer3751,histórico insuficiente
+customer3752,histórico insuficiente
+customer3753,histórico insuficiente
+customer3754,histórico insuficiente
+customer3755,histórico insuficiente
+customer3756,histórico insuficiente
+customer3757,histórico insuficiente
+customer3758,estável
+customer3759,estável
+customer376,estável
+customer3760,histórico insuficiente
+customer3761,estável
+customer3762,histórico insuficiente
+customer3763,histórico insuficiente
+customer3764,histórico insuficiente
+customer3765,decrescente
+customer3766,histórico insuficiente
+customer3767,histórico insuficiente
+customer3768,estável
+customer3769,histórico insuficiente
+customer377,estável
+customer3770,decrescente
+customer3771,histórico insuficiente
+customer3772,estável
+customer3773,crescente
+customer3774,estável
+customer3775,histórico insuficiente
+customer3776,histórico insuficiente
+customer3777,histórico insuficiente
+customer3778,histórico insuficiente
+customer3779,histórico insuficiente
+customer378,decrescente
+customer3780,estável
+customer3781,histórico insuficiente
+customer3782,estável
+customer3783,histórico insuficiente
+customer3784,estável
+customer3785,estável
+customer3786,estável
+customer3787,histórico insuficiente
+customer3788,histórico insuficiente
+customer3789,histórico insuficiente
+customer379,decrescente
+customer3790,histórico insuficiente
+customer3791,histórico insuficiente
+customer3792,estável
+customer3793,estável
+customer3794,histórico insuficiente
+customer3795,histórico insuficiente
+customer3796,decrescente
+customer3797,histórico insuficiente
+customer3798,decrescente
+customer3799,histórico insuficiente
+customer38,estável
+customer380,decrescente
+customer3800,histórico insuficiente
+customer3801,histórico insuficiente
+customer3802,histórico insuficiente
+customer3803,histórico insuficiente
+customer3804,crescente
+customer3805,crescente
+customer3806,histórico insuficiente
+customer3807,estável
+customer3808,estável
+customer3809,histórico insuficiente
+customer381,decrescente
+customer3810,histórico insuficiente
+customer3811,histórico insuficiente
+customer3812,crescente
+customer3813,histórico insuficiente
+customer3814,histórico insuficiente
+customer3815,histórico insuficiente
+customer3816,decrescente
+customer3817,histórico insuficiente
+customer3818,histórico insuficiente
+customer3819,histórico insuficiente
+customer382,crescente
+customer3820,crescente
+customer3821,decrescente
+customer3822,histórico insuficiente
+customer3823,histórico insuficiente
+customer3824,estável
+customer3825,histórico insuficiente
+customer3826,estável
+customer3827,histórico insuficiente
+customer3828,histórico insuficiente
+customer3829,histórico insuficiente
+customer383,decrescente
+customer3830,histórico insuficiente
+customer3831,estável
+customer3832,histórico insuficiente
+customer3833,estável
+customer3834,estável
+customer3835,histórico insuficiente
+customer3836,histórico insuficiente
+customer3837,decrescente
+customer3838,estável
+customer3839,histórico insuficiente
+customer384,histórico insuficiente
+customer3840,histórico insuficiente
+customer3841,histórico insuficiente
+customer3842,estável
+customer3843,histórico insuficiente
+customer3844,histórico insuficiente
+customer3845,histórico insuficiente
+customer3846,histórico insuficiente
+customer3847,histórico insuficiente
+customer3848,crescente
+customer3849,histórico insuficiente
+customer385,decrescente
+customer3850,histórico insuficiente
+customer3851,histórico insuficiente
+customer3852,histórico insuficiente
+customer3853,estável
+customer3854,histórico insuficiente
+customer3855,crescente
+customer3856,histórico insuficiente
+customer3857,histórico insuficiente
+customer3858,histórico insuficiente
+customer3859,estável
+customer386,estável
+customer3860,histórico insuficiente
+customer3861,estável
+customer3862,histórico insuficiente
+customer3863,estável
+customer3864,decrescente
+customer3865,histórico insuficiente
+customer3866,estável
+customer3867,histórico insuficiente
+customer3868,estável
+customer3869,estável
+customer387,crescente
+customer3870,crescente
+customer3871,estável
+customer3872,histórico insuficiente
+customer3873,histórico insuficiente
+customer3874,crescente
+customer3875,histórico insuficiente
+customer3876,estável
+customer3877,histórico insuficiente
+customer3878,estável
+customer3879,histórico insuficiente
+customer388,crescente
+customer3880,histórico insuficiente
+customer3881,histórico insuficiente
+customer3882,histórico insuficiente
+customer3883,histórico insuficiente
+customer3884,histórico insuficiente
+customer3885,histórico insuficiente
+customer3886,histórico insuficiente
+customer3887,estável
+customer3888,histórico insuficiente
+customer3889,histórico insuficiente
+customer389,crescente
+customer3890,decrescente
+customer3891,crescente
+customer3892,sem depósito aprovado
+customer3893,estável
+customer3894,estável
+customer3895,histórico insuficiente
+customer3896,crescente
+customer3897,estável
+customer3898,histórico insuficiente
+customer3899,estável
+customer39,estável
+customer390,estável
+customer3900,histórico insuficiente
+customer3901,histórico insuficiente
+customer3902,histórico insuficiente
+customer3903,crescente
+customer3904,histórico insuficiente
+customer3905,histórico insuficiente
+customer3906,histórico insuficiente
+customer3907,estável
+customer3908,histórico insuficiente
+customer3909,estável
+customer391,histórico insuficiente
+customer3910,histórico insuficiente
+customer3911,histórico insuficiente
+customer3912,estável
+customer3913,crescente
+customer3914,estável
+customer3915,estável
+customer3916,histórico insuficiente
+customer3917,estável
+customer3918,histórico insuficiente
+customer3919,estável
+customer392,estável
+customer3920,histórico insuficiente
+customer3921,histórico insuficiente
+customer3922,crescente
+customer3923,estável
+customer3924,histórico insuficiente
+customer3925,histórico insuficiente
+customer3926,histórico insuficiente
+customer3927,histórico insuficiente
+customer3928,histórico insuficiente
+customer3929,histórico insuficiente
+customer393,estável
+customer3930,estável
+customer3931,estável
+customer3932,crescente
+customer3933,histórico insuficiente
+customer3934,histórico insuficiente
+customer3935,histórico insuficiente
+customer3936,histórico insuficiente
+customer3937,estável
+customer3938,histórico insuficiente
+customer3939,histórico insuficiente
+customer394,crescente
+customer3940,estável
+customer3941,histórico insuficiente
+customer3942,crescente
+customer3943,histórico insuficiente
+customer3944,histórico insuficiente
+customer3945,estável
+customer3946,histórico insuficiente
+customer3947,histórico insuficiente
+customer3948,estável
+customer3949,histórico insuficiente
+customer395,estável
+customer3950,histórico insuficiente
+customer3951,histórico insuficiente
+customer3952,histórico insuficiente
+customer3953,histórico insuficiente
+customer3954,histórico insuficiente
+customer3955,histórico insuficiente
+customer3956,histórico insuficiente
+customer3957,histórico insuficiente
+customer3958,histórico insuficiente
+customer3959,crescente
+customer396,crescente
+customer3960,histórico insuficiente
+customer3961,histórico insuficiente
+customer3962,crescente
+customer3963,histórico insuficiente
+customer3964,estável
+customer3965,crescente
+customer3966,estável
+customer3967,histórico insuficiente
+customer3968,histórico insuficiente
+customer3969,estável
+customer397,estável
+customer3970,sem depósito aprovado
+customer3971,estável
+customer3972,decrescente
+customer3973,crescente
+customer3974,estável
+customer3975,histórico insuficiente
+customer3976,crescente
+customer3977,histórico insuficiente
+customer3978,histórico insuficiente
+customer3979,estável
+customer398,crescente
+customer3980,histórico insuficiente
+customer3981,histórico insuficiente
+customer3982,histórico insuficiente
+customer3983,histórico insuficiente
+customer3984,histórico insuficiente
+customer3985,histórico insuficiente
+customer3986,crescente
+customer3987,histórico insuficiente
+customer3988,histórico insuficiente
+customer3989,estável
+customer399,estável
+customer3990,histórico insuficiente
+customer3991,histórico insuficiente
+customer3992,histórico insuficiente
+customer3993,estável
+customer3994,histórico insuficiente
+customer3995,histórico insuficiente
+customer3996,histórico insuficiente
+customer3997,estável
+customer3998,histórico insuficiente
+customer3999,histórico insuficiente
+customer4,estável
+customer40,decrescente
+customer400,estável
+customer4000,histórico insuficiente
+customer4001,estável
+customer4002,histórico insuficiente
+customer4003,histórico insuficiente
+customer4004,estável
+customer4005,histórico insuficiente
+customer4006,estável
+customer4007,estável
+customer4008,estável
+customer4009,histórico insuficiente
+customer401,crescente
+customer4010,histórico insuficiente
+customer4011,crescente
+customer4012,crescente
+customer4013,histórico insuficiente
+customer4014,histórico insuficiente
+customer4015,histórico insuficiente
+customer4016,histórico insuficiente
+customer4017,histórico insuficiente
+customer4018,estável
+customer4019,estável
+customer402,estável
+customer4020,histórico insuficiente
+customer4021,estável
+customer4022,histórico insuficiente
+customer4023,histórico insuficiente
+customer4024,decrescente
+customer4025,decrescente
+customer4026,histórico insuficiente
+customer4027,estável
+customer4028,estável
+customer4029,histórico insuficiente
+customer403,estável
+customer4030,crescente
+customer4031,histórico insuficiente
+customer4032,histórico insuficiente
+customer4033,histórico insuficiente
+customer4034,histórico insuficiente
+customer4035,histórico insuficiente
+customer4036,estável
+customer4037,histórico insuficiente
+customer4038,estável
+customer4039,histórico insuficiente
+customer404,decrescente
+customer4040,estável
+customer4041,estável
+customer4042,histórico insuficiente
+customer4043,histórico insuficiente
+customer4044,histórico insuficiente
+customer4045,histórico insuficiente
+customer4046,crescente
+customer4047,histórico insuficiente
+customer4048,histórico insuficiente
+customer4049,histórico insuficiente
+customer405,crescente
+customer4050,histórico insuficiente
+customer4051,histórico insuficiente
+customer4052,histórico insuficiente
+customer4053,histórico insuficiente
+customer4054,histórico insuficiente
+customer4055,histórico insuficiente
+customer4056,estável
+customer4057,histórico insuficiente
+customer4058,histórico insuficiente
+customer4059,histórico insuficiente
+customer406,crescente
+customer4060,estável
+customer4061,histórico insuficiente
+customer4062,histórico insuficiente
+customer4063,histórico insuficiente
+customer4064,histórico insuficiente
+customer4065,histórico insuficiente
+customer4066,histórico insuficiente
+customer4067,histórico insuficiente
+customer4068,histórico insuficiente
+customer4069,histórico insuficiente
+customer407,crescente
+customer4070,histórico insuficiente
+customer4071,histórico insuficiente
+customer4072,histórico insuficiente
+customer4073,estável
+customer4074,histórico insuficiente
+customer4075,histórico insuficiente
+customer4076,estável
+customer4077,histórico insuficiente
+customer4078,estável
+customer4079,histórico insuficiente
+customer408,histórico insuficiente
+customer4080,histórico insuficiente
+customer4081,estável
+customer4082,estável
+customer4083,histórico insuficiente
+customer4084,histórico insuficiente
+customer4085,histórico insuficiente
+customer4086,histórico insuficiente
+customer4087,histórico insuficiente
+customer4088,histórico insuficiente
+customer4089,histórico insuficiente
+customer409,estável
+customer4090,histórico insuficiente
+customer4091,histórico insuficiente
+customer4092,estável
+customer4093,estável
+customer4094,histórico insuficiente
+customer4095,histórico insuficiente
+customer4096,histórico insuficiente
+customer4097,histórico insuficiente
+customer4098,estável
+customer4099,estável
+customer41,estável
+customer410,estável
+customer4100,histórico insuficiente
+customer4101,histórico insuficiente
+customer4102,histórico insuficiente
+customer4103,histórico insuficiente
+customer4104,estável
+customer4105,histórico insuficiente
+customer4106,histórico insuficiente
+customer4107,histórico insuficiente
+customer4108,estável
+customer4109,estável
+customer411,estável
+customer4110,histórico insuficiente
+customer4111,histórico insuficiente
+customer4112,histórico insuficiente
+customer4113,histórico insuficiente
+customer4114,histórico insuficiente
+customer4115,histórico insuficiente
+customer4116,histórico insuficiente
+customer4117,decrescente
+customer4118,histórico insuficiente
+customer4119,histórico insuficiente
+customer412,estável
+customer4120,histórico insuficiente
+customer4121,histórico insuficiente
+customer4122,histórico insuficiente
+customer4123,histórico insuficiente
+customer4124,histórico insuficiente
+customer4125,decrescente
+customer4126,estável
+customer4127,histórico insuficiente
+customer4128,estável
+customer4129,histórico insuficiente
+customer413,decrescente
+customer4130,histórico insuficiente
+customer4131,histórico insuficiente
+customer4132,histórico insuficiente
+customer4133,histórico insuficiente
+customer4134,histórico insuficiente
+customer4135,histórico insuficiente
+customer4136,histórico insuficiente
+customer4137,histórico insuficiente
+customer4138,histórico insuficiente
+customer4139,histórico insuficiente
+customer414,estável
+customer4140,crescente
+customer4141,estável
+customer4142,decrescente
+customer4143,histórico insuficiente
+customer4144,histórico insuficiente
+customer4145,histórico insuficiente
+customer4146,histórico insuficiente
+customer4147,histórico insuficiente
+customer4148,histórico insuficiente
+customer4149,histórico insuficiente
+customer415,crescente
+customer4150,histórico insuficiente
+customer4151,estável
+customer4152,histórico insuficiente
+customer4153,histórico insuficiente
+customer4154,decrescente
+customer4155,histórico insuficiente
+customer4156,histórico insuficiente
+customer4157,estável
+customer4158,histórico insuficiente
+customer4159,histórico insuficiente
+customer416,crescente
+customer4160,histórico insuficiente
+customer4161,crescente
+customer4162,histórico insuficiente
+customer4163,histórico insuficiente
+customer4164,histórico insuficiente
+customer4165,histórico insuficiente
+customer4166,histórico insuficiente
+customer4167,histórico insuficiente
+customer4168,histórico insuficiente
+customer4169,decrescente
+customer417,crescente
+customer4170,histórico insuficiente
+customer4171,histórico insuficiente
+customer4172,crescente
+customer4173,histórico insuficiente
+customer4174,histórico insuficiente
+customer4175,histórico insuficiente
+customer4176,histórico insuficiente
+customer4177,histórico insuficiente
+customer4178,histórico insuficiente
+customer4179,histórico insuficiente
+customer418,crescente
+customer4180,histórico insuficiente
+customer4181,estável
+customer4182,estável
+customer4183,histórico insuficiente
+customer4184,histórico insuficiente
+customer4185,histórico insuficiente
+customer4186,histórico insuficiente
+customer4187,histórico insuficiente
+customer4188,histórico insuficiente
+customer4189,histórico insuficiente
+customer419,histórico insuficiente
+customer4190,histórico insuficiente
+customer4191,histórico insuficiente
+customer4192,histórico insuficiente
+customer4193,estável
+customer4194,histórico insuficiente
+customer4195,histórico insuficiente
+customer4196,estável
+customer4197,estável
+customer4198,histórico insuficiente
+customer4199,estável
+customer42,crescente
+customer420,estável
+customer4200,histórico insuficiente
+customer4201,histórico insuficiente
+customer4202,histórico insuficiente
+customer4203,histórico insuficiente
+customer4204,histórico insuficiente
+customer4205,histórico insuficiente
+customer4206,histórico insuficiente
+customer4207,histórico insuficiente
+customer4208,estável
+customer4209,estável
+customer421,estável
+customer4210,crescente
+customer4211,histórico insuficiente
+customer4212,estável
+customer4213,histórico insuficiente
+customer4214,histórico insuficiente
+customer4215,histórico insuficiente
+customer4216,histórico insuficiente
+customer4217,histórico insuficiente
+customer4218,histórico insuficiente
+customer4219,histórico insuficiente
+customer422,decrescente
+customer4220,histórico insuficiente
+customer4221,estável
+customer4222,histórico insuficiente
+customer4223,estável
+customer4224,estável
+customer4225,histórico insuficiente
+customer4226,estável
+customer4227,estável
+customer4228,histórico insuficiente
+customer4229,histórico insuficiente
+customer423,decrescente
+customer4230,histórico insuficiente
+customer4231,histórico insuficiente
+customer4232,histórico insuficiente
+customer4233,histórico insuficiente
+customer4234,histórico insuficiente
+customer4235,histórico insuficiente
+customer4236,histórico insuficiente
+customer4237,histórico insuficiente
+customer4238,histórico insuficiente
+customer4239,histórico insuficiente
+customer424,histórico insuficiente
+customer4240,histórico insuficiente
+customer4241,histórico insuficiente
+customer4242,histórico insuficiente
+customer4243,estável
+customer4244,histórico insuficiente
+customer4245,histórico insuficiente
+customer4246,histórico insuficiente
+customer4247,histórico insuficiente
+customer4248,histórico insuficiente
+customer4249,histórico insuficiente
+customer425,estável
+customer4250,histórico insuficiente
+customer4251,crescente
+customer4252,histórico insuficiente
+customer4253,histórico insuficiente
+customer4254,estável
+customer4255,histórico insuficiente
+customer4256,histórico insuficiente
+customer4257,crescente
+customer4258,histórico insuficiente
+customer4259,histórico insuficiente
+customer426,crescente
+customer4260,histórico insuficiente
+customer4261,crescente
+customer4262,histórico insuficiente
+customer4263,estável
+customer4264,histórico insuficiente
+customer4265,histórico insuficiente
+customer4266,histórico insuficiente
+customer4267,crescente
+customer4268,histórico insuficiente
+customer4269,histórico insuficiente
+customer427,estável
+customer4270,histórico insuficiente
+customer4271,histórico insuficiente
+customer4272,histórico insuficiente
+customer4273,histórico insuficiente
+customer4274,histórico insuficiente
+customer4275,histórico insuficiente
+customer4276,histórico insuficiente
+customer4277,histórico insuficiente
+customer4278,histórico insuficiente
+customer4279,histórico insuficiente
+customer428,crescente
+customer4280,histórico insuficiente
+customer4281,crescente
+customer4282,estável
+customer4283,estável
+customer4284,estável
+customer4285,histórico insuficiente
+customer4286,crescente
+customer4287,histórico insuficiente
+customer4288,histórico insuficiente
+customer4289,decrescente
+customer429,estável
+customer4290,histórico insuficiente
+customer4291,histórico insuficiente
+customer4292,histórico insuficiente
+customer4293,histórico insuficiente
+customer4294,histórico insuficiente
+customer4295,crescente
+customer4296,histórico insuficiente
+customer4297,estável
+customer4298,histórico insuficiente
+customer4299,histórico insuficiente
+customer43,histórico insuficiente
+customer430,estável
+customer4300,crescente
+customer4301,histórico insuficiente
+customer4302,estável
+customer4303,histórico insuficiente
+customer4304,histórico insuficiente
+customer4305,histórico insuficiente
+customer4306,histórico insuficiente
+customer4307,histórico insuficiente
+customer4308,histórico insuficiente
+customer4309,histórico insuficiente
+customer431,crescente
+customer4310,histórico insuficiente
+customer4311,histórico insuficiente
+customer4312,crescente
+customer4313,histórico insuficiente
+customer4314,estável
+customer4315,histórico insuficiente
+customer4316,estável
+customer4317,histórico insuficiente
+customer4318,crescente
+customer4319,histórico insuficiente
+customer432,estável
+customer4320,histórico insuficiente
+customer4321,histórico insuficiente
+customer4322,histórico insuficiente
+customer4323,histórico insuficiente
+customer4324,histórico insuficiente
+customer4325,histórico insuficiente
+customer4326,histórico insuficiente
+customer4327,histórico insuficiente
+customer4328,histórico insuficiente
+customer4329,histórico insuficiente
+customer433,estável
+customer4330,histórico insuficiente
+customer4331,histórico insuficiente
+customer4332,estável
+customer4333,histórico insuficiente
+customer4334,histórico insuficiente
+customer4335,histórico insuficiente
+customer4336,histórico insuficiente
+customer4337,histórico insuficiente
+customer4338,histórico insuficiente
+customer4339,histórico insuficiente
+customer434,histórico insuficiente
+customer4340,histórico insuficiente
+customer4341,histórico insuficiente
+customer4342,histórico insuficiente
+customer4343,histórico insuficiente
+customer4344,histórico insuficiente
+customer4345,histórico insuficiente
+customer4346,histórico insuficiente
+customer4347,histórico insuficiente
+customer4348,histórico insuficiente
+customer4349,decrescente
+customer435,decrescente
+customer4350,histórico insuficiente
+customer4351,histórico insuficiente
+customer4352,histórico insuficiente
+customer4353,histórico insuficiente
+customer4354,histórico insuficiente
+customer4355,estável
+customer4356,histórico insuficiente
+customer4357,histórico insuficiente
+customer4358,histórico insuficiente
+customer4359,histórico insuficiente
+customer436,estável
+customer4360,histórico insuficiente
+customer4361,histórico insuficiente
+customer4362,histórico insuficiente
+customer4363,histórico insuficiente
+customer4364,histórico insuficiente
+customer4365,histórico insuficiente
+customer4366,histórico insuficiente
+customer4367,histórico insuficiente
+customer4368,histórico insuficiente
+customer4369,estável
+customer437,estável
+customer4370,histórico insuficiente
+customer4371,histórico insuficiente
+customer4372,histórico insuficiente
+customer4373,histórico insuficiente
+customer4374,histórico insuficiente
+customer4375,decrescente
+customer4376,histórico insuficiente
+customer4377,histórico insuficiente
+customer4378,histórico insuficiente
+customer4379,crescente
+customer438,decrescente
+customer4380,histórico insuficiente
+customer4381,estável
+customer4382,histórico insuficiente
+customer4383,histórico insuficiente
+customer4384,histórico insuficiente
+customer4385,histórico insuficiente
+customer4386,histórico insuficiente
+customer4387,histórico insuficiente
+customer4388,histórico insuficiente
+customer4389,histórico insuficiente
+customer439,estável
+customer4390,histórico insuficiente
+customer4391,crescente
+customer4392,estável
+customer4393,histórico insuficiente
+customer4394,estável
+customer4395,estável
+customer4396,estável
+customer4397,histórico insuficiente
+customer4398,histórico insuficiente
+customer4399,estável
+customer44,decrescente
+customer440,estável
+customer4400,histórico insuficiente
+customer4401,histórico insuficiente
+customer4402,histórico insuficiente
+customer4403,estável
+customer4404,histórico insuficiente
+customer4405,histórico insuficiente
+customer4406,histórico insuficiente
+customer4407,histórico insuficiente
+customer4408,estável
+customer4409,histórico insuficiente
+customer441,estável
+customer4410,histórico insuficiente
+customer4411,estável
+customer4412,crescente
+customer4413,crescente
+customer4414,decrescente
+customer4415,histórico insuficiente
+customer4416,histórico insuficiente
+customer4417,estável
+customer4418,histórico insuficiente
+customer4419,histórico insuficiente
+customer442,estável
+customer4420,histórico insuficiente
+customer4421,histórico insuficiente
+customer4422,estável
+customer4423,histórico insuficiente
+customer4424,estável
+customer4425,histórico insuficiente
+customer4426,histórico insuficiente
+customer4427,histórico insuficiente
+customer4428,estável
+customer4429,histórico insuficiente
+customer443,estável
+customer4430,estável
+customer4431,estável
+customer4432,histórico insuficiente
+customer4433,estável
+customer4434,histórico insuficiente
+customer4435,histórico insuficiente
+customer4436,histórico insuficiente
+customer4437,histórico insuficiente
+customer4438,histórico insuficiente
+customer4439,crescente
+customer444,estável
+customer4440,histórico insuficiente
+customer4441,estável
+customer4442,histórico insuficiente
+customer4443,histórico insuficiente
+customer4444,histórico insuficiente
+customer4445,sem depósito aprovado
+customer4446,histórico insuficiente
+customer4447,histórico insuficiente
+customer4448,histórico insuficiente
+customer4449,histórico insuficiente
+customer445,histórico insuficiente
+customer4450,histórico insuficiente
+customer4451,histórico insuficiente
+customer4452,histórico insuficiente
+customer4453,histórico insuficiente
+customer4454,histórico insuficiente
+customer4455,histórico insuficiente
+customer4456,histórico insuficiente
+customer4457,histórico insuficiente
+customer4458,crescente
+customer4459,histórico insuficiente
+customer446,crescente
+customer4460,histórico insuficiente
+customer4461,histórico insuficiente
+customer4462,histórico insuficiente
+customer4463,histórico insuficiente
+customer4464,histórico insuficiente
+customer4465,histórico insuficiente
+customer4466,histórico insuficiente
+customer4467,histórico insuficiente
+customer4468,histórico insuficiente
+customer4469,estável
+customer447,estável
+customer4470,histórico insuficiente
+customer4471,histórico insuficiente
+customer4472,histórico insuficiente
+customer4473,histórico insuficiente
+customer4474,histórico insuficiente
+customer4475,histórico insuficiente
+customer4476,histórico insuficiente
+customer4477,histórico insuficiente
+customer4478,histórico insuficiente
+customer4479,histórico insuficiente
+customer448,estável
+customer4480,histórico insuficiente
+customer4481,histórico insuficiente
+customer4482,histórico insuficiente
+customer4483,histórico insuficiente
+customer4484,histórico insuficiente
+customer4485,histórico insuficiente
+customer4486,histórico insuficiente
+customer4487,histórico insuficiente
+customer4488,histórico insuficiente
+customer4489,histórico insuficiente
+customer449,decrescente
+customer4490,histórico insuficiente
+customer4491,histórico insuficiente
+customer4492,histórico insuficiente
+customer4493,estável
+customer4494,histórico insuficiente
+customer4495,histórico insuficiente
+customer4496,histórico insuficiente
+customer4497,histórico insuficiente
+customer4498,histórico insuficiente
+customer4499,histórico insuficiente
+customer45,estável
+customer450,crescente
+customer4500,histórico insuficiente
+customer4501,histórico insuficiente
+customer4502,histórico insuficiente
+customer4503,histórico insuficiente
+customer4504,histórico insuficiente
+customer4505,histórico insuficiente
+customer4506,crescente
+customer4507,histórico insuficiente
+customer4508,histórico insuficiente
+customer4509,estável
+customer451,crescente
+customer4510,histórico insuficiente
+customer4511,histórico insuficiente
+customer4512,histórico insuficiente
+customer4513,histórico insuficiente
+customer4514,histórico insuficiente
+customer4515,histórico insuficiente
+customer4516,histórico insuficiente
+customer4517,estável
+customer4518,histórico insuficiente
+customer4519,histórico insuficiente
+customer452,decrescente
+customer4520,histórico insuficiente
+customer4521,histórico insuficiente
+customer4522,histórico insuficiente
+customer4523,histórico insuficiente
+customer4524,histórico insuficiente
+customer4525,histórico insuficiente
+customer4526,histórico insuficiente
+customer4527,histórico insuficiente
+customer4528,histórico insuficiente
+customer4529,histórico insuficiente
+customer453,estável
+customer4530,estável
+customer4531,histórico insuficiente
+customer4532,histórico insuficiente
+customer4533,estável
+customer4534,histórico insuficiente
+customer4535,histórico insuficiente
+customer4536,histórico insuficiente
+customer4537,histórico insuficiente
+customer4538,histórico insuficiente
+customer4539,histórico insuficiente
+customer454,crescente
+customer4540,histórico insuficiente
+customer4541,histórico insuficiente
+customer4542,histórico insuficiente
+customer4543,histórico insuficiente
+customer4544,histórico insuficiente
+customer4545,histórico insuficiente
+customer4546,histórico insuficiente
+customer4547,histórico insuficiente
+customer4548,histórico insuficiente
+customer4549,histórico insuficiente
+customer455,decrescente
+customer4550,histórico insuficiente
+customer4551,crescente
+customer4552,estável
+customer4553,crescente
+customer4554,histórico insuficiente
+customer4555,histórico insuficiente
+customer4556,histórico insuficiente
+customer4557,histórico insuficiente
+customer4558,crescente
+customer4559,histórico insuficiente
+customer456,estável
+customer4560,histórico insuficiente
+customer4561,histórico insuficiente
+customer4562,histórico insuficiente
+customer4563,histórico insuficiente
+customer4564,histórico insuficiente
+customer4565,histórico insuficiente
+customer4566,histórico insuficiente
+customer4567,histórico insuficiente
+customer4568,estável
+customer4569,histórico insuficiente
+customer457,crescente
+customer4570,histórico insuficiente
+customer4571,histórico insuficiente
+customer4572,histórico insuficiente
+customer4573,histórico insuficiente
+customer4574,histórico insuficiente
+customer4575,crescente
+customer4576,histórico insuficiente
+customer4577,decrescente
+customer4578,histórico insuficiente
+customer4579,histórico insuficiente
+customer458,crescente
+customer4580,histórico insuficiente
+customer4581,histórico insuficiente
+customer4582,estável
+customer4583,sem depósito aprovado
+customer4584,histórico insuficiente
+customer4585,estável
+customer4586,histórico insuficiente
+customer4587,histórico insuficiente
+customer4588,histórico insuficiente
+customer4589,histórico insuficiente
+customer459,estável
+customer4590,histórico insuficiente
+customer4591,estável
+customer4592,histórico insuficiente
+customer4593,histórico insuficiente
+customer4594,histórico insuficiente
+customer4595,histórico insuficiente
+customer4596,histórico insuficiente
+customer4597,histórico insuficiente
+customer4598,histórico insuficiente
+customer4599,histórico insuficiente
+customer46,estável
+customer460,histórico insuficiente
+customer4600,histórico insuficiente
+customer4601,histórico insuficiente
+customer4602,histórico insuficiente
+customer4603,estável
+customer4604,histórico insuficiente
+customer4605,estável
+customer4606,histórico insuficiente
+customer4607,histórico insuficiente
+customer4608,histórico insuficiente
+customer4609,histórico insuficiente
+customer461,estável
+customer4610,histórico insuficiente
+customer4611,histórico insuficiente
+customer4612,histórico insuficiente
+customer4613,histórico insuficiente
+customer4614,histórico insuficiente
+customer4615,histórico insuficiente
+customer4616,histórico insuficiente
+customer4617,histórico insuficiente
+customer4618,sem depósito aprovado
+customer4619,histórico insuficiente
+customer462,estável
+customer4620,histórico insuficiente
+customer4621,histórico insuficiente
+customer4622,histórico insuficiente
+customer4623,histórico insuficiente
+customer4624,estável
+customer4625,histórico insuficiente
+customer4626,histórico insuficiente
+customer4627,histórico insuficiente
+customer4628,histórico insuficiente
+customer4629,histórico insuficiente
+customer463,estável
+customer4630,histórico insuficiente
+customer4631,histórico insuficiente
+customer4632,histórico insuficiente
+customer4633,histórico insuficiente
+customer4634,histórico insuficiente
+customer4635,histórico insuficiente
+customer4636,crescente
+customer4637,histórico insuficiente
+customer4638,histórico insuficiente
+customer4639,histórico insuficiente
+customer464,decrescente
+customer4640,histórico insuficiente
+customer4641,histórico insuficiente
+customer4642,histórico insuficiente
+customer4643,histórico insuficiente
+customer4644,histórico insuficiente
+customer4645,histórico insuficiente
+customer4646,histórico insuficiente
+customer4647,histórico insuficiente
+customer4648,histórico insuficiente
+customer4649,histórico insuficiente
+customer465,histórico insuficiente
+customer4650,histórico insuficiente
+customer4651,histórico insuficiente
+customer4652,estável
+customer4653,histórico insuficiente
+customer4654,estável
+customer4655,histórico insuficiente
+customer4656,histórico insuficiente
+customer4657,crescente
+customer4658,histórico insuficiente
+customer4659,histórico insuficiente
+customer466,crescente
+customer4660,estável
+customer4661,histórico insuficiente
+customer4662,histórico insuficiente
+customer4663,histórico insuficiente
+customer4664,histórico insuficiente
+customer4665,histórico insuficiente
+customer4666,histórico insuficiente
+customer4667,histórico insuficiente
+customer4668,histórico insuficiente
+customer4669,histórico insuficiente
+customer467,decrescente
+customer4670,histórico insuficiente
+customer4671,estável
+customer4672,histórico insuficiente
+customer4673,histórico insuficiente
+customer4674,histórico insuficiente
+customer4675,histórico insuficiente
+customer4676,histórico insuficiente
+customer4677,histórico insuficiente
+customer4678,histórico insuficiente
+customer4679,histórico insuficiente
+customer468,estável
+customer4680,histórico insuficiente
+customer4681,histórico insuficiente
+customer4682,histórico insuficiente
+customer4683,histórico insuficiente
+customer4684,estável
+customer4685,estável
+customer4686,histórico insuficiente
+customer4687,histórico insuficiente
+customer4688,histórico insuficiente
+customer4689,histórico insuficiente
+customer469,crescente
+customer4690,histórico insuficiente
+customer4691,histórico insuficiente
+customer4692,histórico insuficiente
+customer4693,histórico insuficiente
+customer4694,histórico insuficiente
+customer4695,estável
+customer4696,histórico insuficiente
+customer4697,histórico insuficiente
+customer4698,histórico insuficiente
+customer4699,histórico insuficiente
+customer47,estável
+customer470,estável
+customer4700,histórico insuficiente
+customer4701,histórico insuficiente
+customer4702,histórico insuficiente
+customer4703,histórico insuficiente
+customer4704,histórico insuficiente
+customer4705,histórico insuficiente
+customer4706,histórico insuficiente
+customer4707,histórico insuficiente
+customer4708,histórico insuficiente
+customer4709,histórico insuficiente
+customer471,decrescente
+customer4710,histórico insuficiente
+customer4711,histórico insuficiente
+customer4712,histórico insuficiente
+customer4713,histórico insuficiente
+customer4714,sem depósito aprovado
+customer4715,histórico insuficiente
+customer4716,crescente
+customer4717,histórico insuficiente
+customer4718,histórico insuficiente
+customer4719,histórico insuficiente
+customer472,decrescente
+customer4720,histórico insuficiente
+customer4721,histórico insuficiente
+customer4722,histórico insuficiente
+customer4723,histórico insuficiente
+customer4724,histórico insuficiente
+customer4725,histórico insuficiente
+customer4726,histórico insuficiente
+customer4727,histórico insuficiente
+customer4728,histórico insuficiente
+customer4729,histórico insuficiente
+customer473,decrescente
+customer4730,histórico insuficiente
+customer4731,estável
+customer4732,sem depósito aprovado
+customer4733,histórico insuficiente
+customer4734,histórico insuficiente
+customer4735,histórico insuficiente
+customer4736,histórico insuficiente
+customer4737,histórico insuficiente
+customer4738,histórico insuficiente
+customer4739,histórico insuficiente
+customer474,estável
+customer4740,histórico insuficiente
+customer4741,histórico insuficiente
+customer4742,histórico insuficiente
+customer4743,histórico insuficiente
+customer4744,estável
+customer4745,histórico insuficiente
+customer4746,histórico insuficiente
+customer4747,histórico insuficiente
+customer4748,histórico insuficiente
+customer4749,histórico insuficiente
+customer475,decrescente
+customer4750,histórico insuficiente
+customer4751,histórico insuficiente
+customer4752,histórico insuficiente
+customer4753,histórico insuficiente
+customer4754,histórico insuficiente
+customer4755,histórico insuficiente
+customer4756,histórico insuficiente
+customer4757,estável
+customer4758,histórico insuficiente
+customer4759,histórico insuficiente
+customer476,histórico insuficiente
+customer4760,histórico insuficiente
+customer4761,histórico insuficiente
+customer4762,histórico insuficiente
+customer4763,histórico insuficiente
+customer4764,histórico insuficiente
+customer4765,histórico insuficiente
+customer4766,histórico insuficiente
+customer4767,histórico insuficiente
+customer4768,histórico insuficiente
+customer4769,histórico insuficiente
+customer477,decrescente
+customer4770,histórico insuficiente
+customer4771,histórico insuficiente
+customer4772,histórico insuficiente
+customer4773,histórico insuficiente
+customer4774,histórico insuficiente
+customer4775,histórico insuficiente
+customer4776,histórico insuficiente
+customer4777,estável
+customer4778,histórico insuficiente
+customer4779,histórico insuficiente
+customer478,crescente
+customer4780,histórico insuficiente
+customer4781,histórico insuficiente
+customer4782,histórico insuficiente
+customer4783,histórico insuficiente
+customer4784,histórico insuficiente
+customer4785,histórico insuficiente
+customer4786,histórico insuficiente
+customer4787,histórico insuficiente
+customer4788,histórico insuficiente
+customer4789,histórico insuficiente
+customer479,histórico insuficiente
+customer4790,estável
+customer4791,sem depósito aprovado
+customer4792,histórico insuficiente
+customer4793,histórico insuficiente
+customer4794,histórico insuficiente
+customer4795,histórico insuficiente
+customer4796,histórico insuficiente
+customer4797,histórico insuficiente
+customer4798,histórico insuficiente
+customer4799,histórico insuficiente
+customer48,crescente
+customer480,decrescente
+customer4800,histórico insuficiente
+customer4801,histórico insuficiente
+customer4802,estável
+customer4803,histórico insuficiente
+customer4804,histórico insuficiente
+customer4805,histórico insuficiente
+customer4806,histórico insuficiente
+customer4807,histórico insuficiente
+customer4808,histórico insuficiente
+customer4809,histórico insuficiente
+customer481,estável
+customer4810,histórico insuficiente
+customer4811,histórico insuficiente
+customer4812,histórico insuficiente
+customer4813,estável
+customer4814,histórico insuficiente
+customer4815,estável
+customer4816,histórico insuficiente
+customer4817,histórico insuficiente
+customer4818,histórico insuficiente
+customer4819,histórico insuficiente
+customer482,crescente
+customer4820,histórico insuficiente
+customer4821,histórico insuficiente
+customer4822,histórico insuficiente
+customer4823,histórico insuficiente
+customer4824,histórico insuficiente
+customer4825,histórico insuficiente
+customer4826,histórico insuficiente
+customer4827,histórico insuficiente
+customer4828,histórico insuficiente
+customer4829,estável
+customer483,crescente
+customer4830,histórico insuficiente
+customer4831,histórico insuficiente
+customer4832,histórico insuficiente
+customer4833,histórico insuficiente
+customer4834,histórico insuficiente
+customer4835,histórico insuficiente
+customer4836,histórico insuficiente
+customer4837,histórico insuficiente
+customer4838,histórico insuficiente
+customer4839,histórico insuficiente
+customer484,crescente
+customer4840,histórico insuficiente
+customer4841,histórico insuficiente
+customer4842,histórico insuficiente
+customer4843,histórico insuficiente
+customer4844,sem depósito aprovado
+customer4845,histórico insuficiente
+customer4846,histórico insuficiente
+customer4847,histórico insuficiente
+customer4848,histórico insuficiente
+customer4849,histórico insuficiente
+customer485,decrescente
+customer4850,histórico insuficiente
+customer4851,histórico insuficiente
+customer4852,histórico insuficiente
+customer4853,sem depósito aprovado
+customer4854,histórico insuficiente
+customer4855,histórico insuficiente
+customer4856,histórico insuficiente
+customer4857,histórico insuficiente
+customer4858,histórico insuficiente
+customer4859,histórico insuficiente
+customer486,estável
+customer4860,histórico insuficiente
+customer4861,histórico insuficiente
+customer4862,histórico insuficiente
+customer4863,histórico insuficiente
+customer4864,histórico insuficiente
+customer4865,sem depósito aprovado
+customer4866,histórico insuficiente
+customer4867,histórico insuficiente
+customer4868,histórico insuficiente
+customer4869,estável
+customer487,crescente
+customer4870,histórico insuficiente
+customer4871,histórico insuficiente
+customer4872,histórico insuficiente
+customer4873,histórico insuficiente
+customer4874,histórico insuficiente
+customer4875,estável
+customer4876,histórico insuficiente
+customer4877,histórico insuficiente
+customer4878,histórico insuficiente
+customer4879,histórico insuficiente
+customer488,estável
+customer4880,histórico insuficiente
+customer4881,histórico insuficiente
+customer4882,histórico insuficiente
+customer4883,histórico insuficiente
+customer4884,histórico insuficiente
+customer4885,histórico insuficiente
+customer4886,histórico insuficiente
+customer4887,histórico insuficiente
+customer4888,histórico insuficiente
+customer4889,histórico insuficiente
+customer489,crescente
+customer4890,histórico insuficiente
+customer4891,histórico insuficiente
+customer4892,histórico insuficiente
+customer4893,histórico insuficiente
+customer4894,histórico insuficiente
+customer4895,histórico insuficiente
+customer4896,histórico insuficiente
+customer4897,histórico insuficiente
+customer4898,histórico insuficiente
+customer4899,histórico insuficiente
+customer49,estável
+customer490,decrescente
+customer4900,histórico insuficiente
+customer4901,histórico insuficiente
+customer4902,histórico insuficiente
+customer4903,histórico insuficiente
+customer4904,histórico insuficiente
+customer4905,crescente
+customer4906,estável
+customer4907,histórico insuficiente
+customer4908,histórico insuficiente
+customer4909,estável
+customer491,estável
+customer4910,histórico insuficiente
+customer4911,crescente
+customer4912,estável
+customer4913,histórico insuficiente
+customer4914,histórico insuficiente
+customer4915,histórico insuficiente
+customer4916,histórico insuficiente
+customer4917,histórico insuficiente
+customer4918,histórico insuficiente
+customer4919,estável
+customer492,histórico insuficiente
+customer4920,histórico insuficiente
+customer4921,histórico insuficiente
+customer4922,histórico insuficiente
+customer4923,histórico insuficiente
+customer4924,histórico insuficiente
+customer4925,histórico insuficiente
+customer4926,histórico insuficiente
+customer4927,histórico insuficiente
+customer4928,histórico insuficiente
+customer4929,histórico insuficiente
+customer493,estável
+customer4930,histórico insuficiente
+customer4931,histórico insuficiente
+customer4932,histórico insuficiente
+customer4933,histórico insuficiente
+customer4934,histórico insuficiente
+customer4935,estável
+customer4936,histórico insuficiente
+customer4937,histórico insuficiente
+customer4938,histórico insuficiente
+customer4939,histórico insuficiente
+customer494,decrescente
+customer4940,histórico insuficiente
+customer4941,histórico insuficiente
+customer4942,histórico insuficiente
+customer4943,histórico insuficiente
+customer4944,histórico insuficiente
+customer4945,decrescente
+customer4946,histórico insuficiente
+customer4947,histórico insuficiente
+customer4948,histórico insuficiente
+customer4949,histórico insuficiente
+customer495,estável
+customer4950,histórico insuficiente
+customer4951,histórico insuficiente
+customer4952,histórico insuficiente
+customer4953,histórico insuficiente
+customer4954,histórico insuficiente
+customer4955,histórico insuficiente
+customer4956,histórico insuficiente
+customer4957,histórico insuficiente
+customer4958,estável
+customer4959,histórico insuficiente
+customer496,estável
+customer4960,histórico insuficiente
+customer4961,histórico insuficiente
+customer4962,histórico insuficiente
+customer4963,histórico insuficiente
+customer4964,histórico insuficiente
+customer4965,histórico insuficiente
+customer4966,histórico insuficiente
+customer4967,histórico insuficiente
+customer4968,histórico insuficiente
+customer4969,histórico insuficiente
+customer497,estável
+customer4970,histórico insuficiente
+customer4971,histórico insuficiente
+customer4972,estável
+customer4973,histórico insuficiente
+customer4974,histórico insuficiente
+customer4975,histórico insuficiente
+customer4976,histórico insuficiente
+customer4977,histórico insuficiente
+customer4978,histórico insuficiente
+customer4979,histórico insuficiente
+customer498,estável
+customer4980,histórico insuficiente
+customer4981,histórico insuficiente
+customer4982,crescente
+customer4983,histórico insuficiente
+customer4984,histórico insuficiente
+customer4985,sem depósito aprovado
+customer4986,histórico insuficiente
+customer4987,histórico insuficiente
+customer4988,histórico insuficiente
+customer4989,histórico insuficiente
+customer499,histórico insuficiente
+customer4990,histórico insuficiente
+customer4991,histórico insuficiente
+customer4992,histórico insuficiente
+customer4993,histórico insuficiente
+customer4994,histórico insuficiente
+customer4995,histórico insuficiente
+customer4996,histórico insuficiente
+customer4997,histórico insuficiente
+customer4998,histórico insuficiente
+customer4999,histórico insuficiente
+customer5,estável
+customer50,crescente
+customer500,estável
+customer5000,histórico insuficiente
+customer5001,histórico insuficiente
+customer5002,histórico insuficiente
+customer5003,histórico insuficiente
+customer5004,histórico insuficiente
+customer5005,histórico insuficiente
+customer5006,histórico insuficiente
+customer5007,histórico insuficiente
+customer5008,histórico insuficiente
+customer5009,histórico insuficiente
+customer501,crescente
+customer5010,histórico insuficiente
+customer5011,histórico insuficiente
+customer5012,histórico insuficiente
+customer5013,histórico insuficiente
+customer5014,histórico insuficiente
+customer5015,histórico insuficiente
+customer5016,histórico insuficiente
+customer5017,histórico insuficiente
+customer5018,histórico insuficiente
+customer5019,histórico insuficiente
+customer502,decrescente
+customer5020,histórico insuficiente
+customer5021,histórico insuficiente
+customer5022,histórico insuficiente
+customer5023,histórico insuficiente
+customer5024,histórico insuficiente
+customer5025,histórico insuficiente
+customer5026,histórico insuficiente
+customer5027,histórico insuficiente
+customer5028,histórico insuficiente
+customer5029,histórico insuficiente
+customer503,estável
+customer5030,histórico insuficiente
+customer5031,histórico insuficiente
+customer5032,histórico insuficiente
+customer5033,histórico insuficiente
+customer5034,histórico insuficiente
+customer5035,histórico insuficiente
+customer5036,histórico insuficiente
+customer5037,histórico insuficiente
+customer5038,histórico insuficiente
+customer5039,histórico insuficiente
+customer504,estável
+customer5040,histórico insuficiente
+customer5041,histórico insuficiente
+customer5042,histórico insuficiente
+customer5043,histórico insuficiente
+customer5044,histórico insuficiente
+customer5045,histórico insuficiente
+customer5046,histórico insuficiente
+customer5047,histórico insuficiente
+customer5048,histórico insuficiente
+customer5049,histórico insuficiente
+customer505,crescente
+customer5050,histórico insuficiente
+customer5051,histórico insuficiente
+customer5052,histórico insuficiente
+customer5053,histórico insuficiente
+customer5054,crescente
+customer5055,histórico insuficiente
+customer5056,histórico insuficiente
+customer5057,histórico insuficiente
+customer5058,histórico insuficiente
+customer5059,histórico insuficiente
+customer506,histórico insuficiente
+customer5060,histórico insuficiente
+customer5061,histórico insuficiente
+customer5062,histórico insuficiente
+customer5063,estável
+customer5064,histórico insuficiente
+customer5065,histórico insuficiente
+customer5066,sem depósito aprovado
+customer5067,histórico insuficiente
+customer5068,histórico insuficiente
+customer5069,histórico insuficiente
+customer507,estável
+customer5070,histórico insuficiente
+customer5071,histórico insuficiente
+customer5072,histórico insuficiente
+customer5073,histórico insuficiente
+customer5074,histórico insuficiente
+customer5075,histórico insuficiente
+customer5076,histórico insuficiente
+customer5077,histórico insuficiente
+customer5078,histórico insuficiente
+customer5079,histórico insuficiente
+customer508,decrescente
+customer5080,histórico insuficiente
+customer5081,histórico insuficiente
+customer5082,histórico insuficiente
+customer5083,histórico insuficiente
+customer5084,histórico insuficiente
+customer5085,histórico insuficiente
+customer5086,histórico insuficiente
+customer5087,histórico insuficiente
+customer5088,histórico insuficiente
+customer5089,histórico insuficiente
+customer509,estável
+customer5090,histórico insuficiente
+customer5091,histórico insuficiente
+customer5092,histórico insuficiente
+customer5093,histórico insuficiente
+customer5094,histórico insuficiente
+customer5095,histórico insuficiente
+customer5096,histórico insuficiente
+customer5097,histórico insuficiente
+customer5098,histórico insuficiente
+customer5099,histórico insuficiente
+customer51,estável
+customer510,histórico insuficiente
+customer5100,histórico insuficiente
+customer5101,histórico insuficiente
+customer5102,histórico insuficiente
+customer5103,histórico insuficiente
+customer5104,histórico insuficiente
+customer5105,histórico insuficiente
+customer5106,histórico insuficiente
+customer5107,histórico insuficiente
+customer5108,histórico insuficiente
+customer5109,histórico insuficiente
+customer511,estável
+customer5110,histórico insuficiente
+customer5111,histórico insuficiente
+customer5112,histórico insuficiente
+customer5113,histórico insuficiente
+customer5114,histórico insuficiente
+customer5115,histórico insuficiente
+customer5116,histórico insuficiente
+customer5117,histórico insuficiente
+customer5118,histórico insuficiente
+customer5119,histórico insuficiente
+customer512,crescente
+customer5120,histórico insuficiente
+customer5121,histórico insuficiente
+customer5122,histórico insuficiente
+customer5123,histórico insuficiente
+customer5124,sem depósito aprovado
+customer5125,estável
+customer5126,histórico insuficiente
+customer5127,histórico insuficiente
+customer5128,histórico insuficiente
+customer5129,histórico insuficiente
+customer513,decrescente
+customer5130,estável
+customer5131,histórico insuficiente
+customer5132,histórico insuficiente
+customer5133,histórico insuficiente
+customer5134,histórico insuficiente
+customer5135,histórico insuficiente
+customer5136,histórico insuficiente
+customer5137,histórico insuficiente
+customer5138,histórico insuficiente
+customer5139,histórico insuficiente
+customer514,estável
+customer5140,histórico insuficiente
+customer5141,histórico insuficiente
+customer5142,histórico insuficiente
+customer5143,histórico insuficiente
+customer5144,histórico insuficiente
+customer5145,histórico insuficiente
+customer5146,histórico insuficiente
+customer5147,histórico insuficiente
+customer5148,histórico insuficiente
+customer5149,histórico insuficiente
+customer515,estável
+customer5150,histórico insuficiente
+customer5151,estável
+customer5152,histórico insuficiente
+customer5153,histórico insuficiente
+customer5154,histórico insuficiente
+customer5155,histórico insuficiente
+customer5156,histórico insuficiente
+customer5157,histórico insuficiente
+customer5158,histórico insuficiente
+customer5159,histórico insuficiente
+customer516,estável
+customer5160,histórico insuficiente
+customer5161,histórico insuficiente
+customer5162,histórico insuficiente
+customer5163,histórico insuficiente
+customer5164,histórico insuficiente
+customer5165,histórico insuficiente
+customer5166,histórico insuficiente
+customer5167,histórico insuficiente
+customer5168,histórico insuficiente
+customer5169,histórico insuficiente
+customer517,estável
+customer5170,histórico insuficiente
+customer5171,histórico insuficiente
+customer5172,histórico insuficiente
+customer5173,histórico insuficiente
+customer5174,histórico insuficiente
+customer5175,histórico insuficiente
+customer5176,histórico insuficiente
+customer5177,histórico insuficiente
+customer5178,histórico insuficiente
+customer5179,histórico insuficiente
+customer518,estável
+customer5180,decrescente
+customer5181,histórico insuficiente
+customer5182,histórico insuficiente
+customer5183,histórico insuficiente
+customer5184,histórico insuficiente
+customer5185,crescente
+customer5186,histórico insuficiente
+customer5187,histórico insuficiente
+customer5188,histórico insuficiente
+customer5189,histórico insuficiente
+customer519,estável
+customer5190,histórico insuficiente
+customer5191,histórico insuficiente
+customer5192,histórico insuficiente
+customer5193,histórico insuficiente
+customer5194,histórico insuficiente
+customer5195,histórico insuficiente
+customer5196,histórico insuficiente
+customer5197,histórico insuficiente
+customer5198,histórico insuficiente
+customer5199,histórico insuficiente
+customer52,decrescente
+customer520,decrescente
+customer5200,histórico insuficiente
+customer5201,histórico insuficiente
+customer5202,histórico insuficiente
+customer5203,histórico insuficiente
+customer5204,histórico insuficiente
+customer5205,histórico insuficiente
+customer5206,histórico insuficiente
+customer5207,histórico insuficiente
+customer5208,histórico insuficiente
+customer5209,histórico insuficiente
+customer521,estável
+customer5210,histórico insuficiente
+customer5211,histórico insuficiente
+customer5212,histórico insuficiente
+customer5213,histórico insuficiente
+customer5214,histórico insuficiente
+customer5215,histórico insuficiente
+customer5216,histórico insuficiente
+customer5217,histórico insuficiente
+customer5218,histórico insuficiente
+customer5219,histórico insuficiente
+customer522,histórico insuficiente
+customer5220,histórico insuficiente
+customer5221,histórico insuficiente
+customer5222,histórico insuficiente
+customer5223,histórico insuficiente
+customer5224,histórico insuficiente
+customer5225,sem depósito aprovado
+customer5226,histórico insuficiente
+customer5227,histórico insuficiente
+customer5228,histórico insuficiente
+customer5229,histórico insuficiente
+customer523,decrescente
+customer5230,histórico insuficiente
+customer5231,histórico insuficiente
+customer5232,histórico insuficiente
+customer5233,histórico insuficiente
+customer5234,histórico insuficiente
+customer5235,histórico insuficiente
+customer5236,histórico insuficiente
+customer5237,histórico insuficiente
+customer5238,histórico insuficiente
+customer5239,histórico insuficiente
+customer524,estável
+customer5240,histórico insuficiente
+customer5241,histórico insuficiente
+customer5242,histórico insuficiente
+customer5243,histórico insuficiente
+customer5244,histórico insuficiente
+customer5245,histórico insuficiente
+customer5246,histórico insuficiente
+customer5247,histórico insuficiente
+customer5248,histórico insuficiente
+customer5249,histórico insuficiente
+customer525,estável
+customer5250,histórico insuficiente
+customer5251,histórico insuficiente
+customer5252,histórico insuficiente
+customer5253,histórico insuficiente
+customer5254,histórico insuficiente
+customer5255,histórico insuficiente
+customer5256,histórico insuficiente
+customer5257,histórico insuficiente
+customer5258,histórico insuficiente
+customer5259,histórico insuficiente
+customer526,decrescente
+customer5260,histórico insuficiente
+customer5261,histórico insuficiente
+customer5262,histórico insuficiente
+customer5263,histórico insuficiente
+customer5264,histórico insuficiente
+customer5265,histórico insuficiente
+customer5266,histórico insuficiente
+customer5267,histórico insuficiente
+customer5268,histórico insuficiente
+customer5269,histórico insuficiente
+customer527,decrescente
+customer5270,histórico insuficiente
+customer5271,histórico insuficiente
+customer5272,histórico insuficiente
+customer5273,histórico insuficiente
+customer5274,histórico insuficiente
+customer5275,histórico insuficiente
+customer5276,histórico insuficiente
+customer5277,histórico insuficiente
+customer5278,histórico insuficiente
+customer5279,histórico insuficiente
+customer528,crescente
+customer5280,histórico insuficiente
+customer5281,histórico insuficiente
+customer5282,histórico insuficiente
+customer5283,histórico insuficiente
+customer5284,histórico insuficiente
+customer5285,histórico insuficiente
+customer5286,histórico insuficiente
+customer5287,histórico insuficiente
+customer5288,histórico insuficiente
+customer5289,histórico insuficiente
+customer529,estável
+customer5290,histórico insuficiente
+customer5291,histórico insuficiente
+customer5292,histórico insuficiente
+customer5293,histórico insuficiente
+customer5294,histórico insuficiente
+customer5295,histórico insuficiente
+customer5296,histórico insuficiente
+customer5297,histórico insuficiente
+customer5298,histórico insuficiente
+customer5299,histórico insuficiente
+customer53,decrescente
+customer530,histórico insuficiente
+customer5300,histórico insuficiente
+customer5301,histórico insuficiente
+customer5302,histórico insuficiente
+customer5303,histórico insuficiente
+customer5304,histórico insuficiente
+customer5305,histórico insuficiente
+customer5306,histórico insuficiente
+customer5307,histórico insuficiente
+customer5308,histórico insuficiente
+customer5309,histórico insuficiente
+customer531,crescente
+customer5310,histórico insuficiente
+customer5311,histórico insuficiente
+customer5312,histórico insuficiente
+customer5313,histórico insuficiente
+customer5314,histórico insuficiente
+customer5315,histórico insuficiente
+customer5316,histórico insuficiente
+customer5317,histórico insuficiente
+customer5318,histórico insuficiente
+customer5319,estável
+customer532,histórico insuficiente
+customer5320,histórico insuficiente
+customer5321,histórico insuficiente
+customer5322,histórico insuficiente
+customer5323,histórico insuficiente
+customer5324,histórico insuficiente
+customer5325,histórico insuficiente
+customer5326,histórico insuficiente
+customer5327,histórico insuficiente
+customer5328,histórico insuficiente
+customer5329,histórico insuficiente
+customer533,estável
+customer5330,histórico insuficiente
+customer5331,histórico insuficiente
+customer5332,histórico insuficiente
+customer5333,histórico insuficiente
+customer5334,histórico insuficiente
+customer5335,histórico insuficiente
+customer5336,histórico insuficiente
+customer5337,histórico insuficiente
+customer5338,histórico insuficiente
+customer5339,histórico insuficiente
+customer534,crescente
+customer5340,histórico insuficiente
+customer5341,histórico insuficiente
+customer5342,histórico insuficiente
+customer5343,histórico insuficiente
+customer5344,histórico insuficiente
+customer5345,histórico insuficiente
+customer5346,histórico insuficiente
+customer5347,histórico insuficiente
+customer5348,histórico insuficiente
+customer5349,histórico insuficiente
+customer535,crescente
+customer5350,histórico insuficiente
+customer5351,histórico insuficiente
+customer5352,histórico insuficiente
+customer5353,histórico insuficiente
+customer5354,histórico insuficiente
+customer5355,histórico insuficiente
+customer5356,histórico insuficiente
+customer5357,histórico insuficiente
+customer5358,histórico insuficiente
+customer5359,histórico insuficiente
+customer536,crescente
+customer5360,histórico insuficiente
+customer5361,histórico insuficiente
+customer5362,histórico insuficiente
+customer5363,histórico insuficiente
+customer5364,histórico insuficiente
+customer5365,histórico insuficiente
+customer5366,sem depósito aprovado
+customer5367,histórico insuficiente
+customer5368,histórico insuficiente
+customer5369,histórico insuficiente
+customer537,estável
+customer5370,sem depósito aprovado
+customer5371,histórico insuficiente
+customer5372,histórico insuficiente
+customer5373,histórico insuficiente
+customer5374,histórico insuficiente
+customer5375,histórico insuficiente
+customer5376,histórico insuficiente
+customer5377,histórico insuficiente
+customer5378,histórico insuficiente
+customer5379,histórico insuficiente
+customer538,estável
+customer5380,histórico insuficiente
+customer5381,histórico insuficiente
+customer5382,sem depósito aprovado
+customer5383,histórico insuficiente
+customer5384,histórico insuficiente
+customer5385,histórico insuficiente
+customer5386,histórico insuficiente
+customer5387,histórico insuficiente
+customer5388,histórico insuficiente
+customer5389,histórico insuficiente
+customer539,crescente
+customer5390,histórico insuficiente
+customer5391,histórico insuficiente
+customer5392,histórico insuficiente
+customer5393,histórico insuficiente
+customer5394,histórico insuficiente
+customer5395,histórico insuficiente
+customer5396,histórico insuficiente
+customer5397,histórico insuficiente
+customer5398,histórico insuficiente
+customer5399,histórico insuficiente
+customer54,estável
+customer540,decrescente
+customer5400,histórico insuficiente
+customer5401,histórico insuficiente
+customer5402,histórico insuficiente
+customer5403,histórico insuficiente
+customer5404,histórico insuficiente
+customer5405,histórico insuficiente
+customer5406,histórico insuficiente
+customer5407,sem depósito aprovado
+customer5408,histórico insuficiente
+customer5409,histórico insuficiente
+customer541,crescente
+customer5410,histórico insuficiente
+customer5411,histórico insuficiente
+customer5412,histórico insuficiente
+customer5413,histórico insuficiente
+customer5414,histórico insuficiente
+customer5415,histórico insuficiente
+customer5416,histórico insuficiente
+customer5417,histórico insuficiente
+customer5418,histórico insuficiente
+customer5419,histórico insuficiente
+customer542,estável
+customer5420,histórico insuficiente
+customer5421,histórico insuficiente
+customer5422,histórico insuficiente
+customer5423,histórico insuficiente
+customer5424,histórico insuficiente
+customer5425,histórico insuficiente
+customer5426,histórico insuficiente
+customer5427,histórico insuficiente
+customer5428,histórico insuficiente
+customer5429,histórico insuficiente
+customer543,crescente
+customer5430,histórico insuficiente
+customer5431,histórico insuficiente
+customer5432,histórico insuficiente
+customer5433,histórico insuficiente
+customer5434,histórico insuficiente
+customer5435,histórico insuficiente
+customer5436,histórico insuficiente
+customer5437,histórico insuficiente
+customer5438,histórico insuficiente
+customer5439,histórico insuficiente
+customer544,estável
+customer5440,histórico insuficiente
+customer5441,histórico insuficiente
+customer5442,histórico insuficiente
+customer5443,histórico insuficiente
+customer5444,histórico insuficiente
+customer5445,histórico insuficiente
+customer5446,histórico insuficiente
+customer5447,histórico insuficiente
+customer5448,histórico insuficiente
+customer5449,histórico insuficiente
+customer545,crescente
+customer5450,histórico insuficiente
+customer5451,histórico insuficiente
+customer5452,histórico insuficiente
+customer5453,histórico insuficiente
+customer5454,histórico insuficiente
+customer5455,histórico insuficiente
+customer5456,histórico insuficiente
+customer5457,histórico insuficiente
+customer5458,histórico insuficiente
+customer5459,histórico insuficiente
+customer546,histórico insuficiente
+customer5460,histórico insuficiente
+customer5461,histórico insuficiente
+customer5462,histórico insuficiente
+customer5463,histórico insuficiente
+customer5464,sem depósito aprovado
+customer5465,histórico insuficiente
+customer5466,sem depósito aprovado
+customer5467,histórico insuficiente
+customer5468,histórico insuficiente
+customer5469,histórico insuficiente
+customer547,estável
+customer5470,histórico insuficiente
+customer5471,histórico insuficiente
+customer5472,histórico insuficiente
+customer5473,histórico insuficiente
+customer5474,histórico insuficiente
+customer5475,histórico insuficiente
+customer5476,histórico insuficiente
+customer5477,histórico insuficiente
+customer5478,histórico insuficiente
+customer5479,histórico insuficiente
+customer548,estável
+customer5480,histórico insuficiente
+customer5481,histórico insuficiente
+customer5482,histórico insuficiente
+customer5483,histórico insuficiente
+customer5484,histórico insuficiente
+customer5485,histórico insuficiente
+customer5486,histórico insuficiente
+customer5487,histórico insuficiente
+customer5488,histórico insuficiente
+customer5489,histórico insuficiente
+customer549,decrescente
+customer5490,histórico insuficiente
+customer5491,histórico insuficiente
+customer5492,histórico insuficiente
+customer5493,histórico insuficiente
+customer5494,histórico insuficiente
+customer5495,histórico insuficiente
+customer5496,histórico insuficiente
+customer5497,histórico insuficiente
+customer5498,histórico insuficiente
+customer5499,histórico insuficiente
+customer55,decrescente
+customer550,estável
+customer5500,histórico insuficiente
+customer5501,histórico insuficiente
+customer5502,histórico insuficiente
+customer5503,histórico insuficiente
+customer5504,histórico insuficiente
+customer5505,histórico insuficiente
+customer5506,histórico insuficiente
+customer5507,histórico insuficiente
+customer5508,histórico insuficiente
+customer5509,histórico insuficiente
+customer551,histórico insuficiente
+customer5510,histórico insuficiente
+customer5511,histórico insuficiente
+customer5512,histórico insuficiente
+customer5513,histórico insuficiente
+customer5514,histórico insuficiente
+customer5515,histórico insuficiente
+customer5516,histórico insuficiente
+customer5517,histórico insuficiente
+customer5518,histórico insuficiente
+customer5519,histórico insuficiente
+customer552,estável
+customer5520,histórico insuficiente
+customer5521,histórico insuficiente
+customer5522,histórico insuficiente
+customer5523,histórico insuficiente
+customer5524,histórico insuficiente
+customer5525,histórico insuficiente
+customer5526,histórico insuficiente
+customer5527,histórico insuficiente
+customer5528,histórico insuficiente
+customer5529,histórico insuficiente
+customer553,crescente
+customer5530,histórico insuficiente
+customer5531,histórico insuficiente
+customer5532,sem depósito aprovado
+customer5533,histórico insuficiente
+customer5534,histórico insuficiente
+customer5535,histórico insuficiente
+customer5536,histórico insuficiente
+customer5537,histórico insuficiente
+customer5538,histórico insuficiente
+customer5539,histórico insuficiente
+customer554,crescente
+customer5540,histórico insuficiente
+customer5541,histórico insuficiente
+customer5542,histórico insuficiente
+customer5543,histórico insuficiente
+customer5544,histórico insuficiente
+customer5545,histórico insuficiente
+customer5546,histórico insuficiente
+customer5547,histórico insuficiente
+customer5548,histórico insuficiente
+customer5549,histórico insuficiente
+customer555,estável
+customer5550,histórico insuficiente
+customer5551,histórico insuficiente
+customer5552,histórico insuficiente
+customer5553,histórico insuficiente
+customer5554,histórico insuficiente
+customer5555,histórico insuficiente
+customer5556,histórico insuficiente
+customer5557,histórico insuficiente
+customer5558,histórico insuficiente
+customer5559,histórico insuficiente
+customer556,crescente
+customer5560,histórico insuficiente
+customer5561,histórico insuficiente
+customer5562,histórico insuficiente
+customer5563,histórico insuficiente
+customer5564,histórico insuficiente
+customer5565,histórico insuficiente
+customer5566,histórico insuficiente
+customer5567,histórico insuficiente
+customer5568,histórico insuficiente
+customer5569,histórico insuficiente
+customer557,crescente
+customer5570,histórico insuficiente
+customer5571,histórico insuficiente
+customer5572,histórico insuficiente
+customer5573,sem depósito aprovado
+customer5574,histórico insuficiente
+customer5575,histórico insuficiente
+customer5576,histórico insuficiente
+customer5577,histórico insuficiente
+customer5578,histórico insuficiente
+customer5579,histórico insuficiente
+customer558,crescente
+customer5580,histórico insuficiente
+customer5581,histórico insuficiente
+customer5582,histórico insuficiente
+customer5583,histórico insuficiente
+customer5584,histórico insuficiente
+customer5585,histórico insuficiente
+customer5586,histórico insuficiente
+customer5587,histórico insuficiente
+customer5588,histórico insuficiente
+customer5589,histórico insuficiente
+customer559,estável
+customer5590,histórico insuficiente
+customer5591,histórico insuficiente
+customer5592,histórico insuficiente
+customer5593,histórico insuficiente
+customer5594,histórico insuficiente
+customer5595,histórico insuficiente
+customer5596,histórico insuficiente
+customer5597,histórico insuficiente
+customer5598,histórico insuficiente
+customer5599,histórico insuficiente
+customer56,crescente
+customer560,histórico insuficiente
+customer5600,histórico insuficiente
+customer5601,histórico insuficiente
+customer5602,histórico insuficiente
+customer5603,histórico insuficiente
+customer5604,histórico insuficiente
+customer5605,histórico insuficiente
+customer5606,histórico insuficiente
+customer5607,histórico insuficiente
+customer5608,histórico insuficiente
+customer5609,histórico insuficiente
+customer561,decrescente
+customer5610,histórico insuficiente
+customer5611,histórico insuficiente
+customer5612,histórico insuficiente
+customer5613,histórico insuficiente
+customer5614,histórico insuficiente
+customer5615,histórico insuficiente
+customer5616,histórico insuficiente
+customer5617,histórico insuficiente
+customer5618,histórico insuficiente
+customer5619,sem depósito aprovado
+customer562,crescente
+customer5620,sem depósito aprovado
+customer5621,histórico insuficiente
+customer5622,histórico insuficiente
+customer5623,histórico insuficiente
+customer5624,histórico insuficiente
+customer5625,histórico insuficiente
+customer5626,histórico insuficiente
+customer5627,histórico insuficiente
+customer5628,histórico insuficiente
+customer5629,histórico insuficiente
+customer563,histórico insuficiente
+customer5630,histórico insuficiente
+customer5631,histórico insuficiente
+customer5632,histórico insuficiente
+customer5633,histórico insuficiente
+customer5634,histórico insuficiente
+customer5635,histórico insuficiente
+customer5636,histórico insuficiente
+customer5637,histórico insuficiente
+customer5638,histórico insuficiente
+customer5639,histórico insuficiente
+customer564,estável
+customer5640,sem depósito aprovado
+customer5641,histórico insuficiente
+customer5642,histórico insuficiente
+customer5643,histórico insuficiente
+customer5644,histórico insuficiente
+customer5645,histórico insuficiente
+customer5646,histórico insuficiente
+customer5647,histórico insuficiente
+customer5648,histórico insuficiente
+customer5649,sem depósito aprovado
+customer565,estável
+customer5650,histórico insuficiente
+customer5651,histórico insuficiente
+customer5652,histórico insuficiente
+customer5653,histórico insuficiente
+customer5654,histórico insuficiente
+customer5655,histórico insuficiente
+customer5656,histórico insuficiente
+customer5657,sem depósito aprovado
+customer5658,sem depósito aprovado
+customer5659,histórico insuficiente
+customer566,estável
+customer5660,histórico insuficiente
+customer5661,histórico insuficiente
+customer5662,sem depósito aprovado
+customer5663,sem depósito aprovado
+customer5664,sem depósito aprovado
+customer5665,sem depósito aprovado
+customer5666,sem depósito aprovado
+customer5667,sem depósito aprovado
+customer5668,sem depósito aprovado
+customer5669,sem depósito aprovado
+customer567,histórico insuficiente
+customer5670,sem depósito aprovado
+customer5671,sem depósito aprovado
+customer5672,sem depósito aprovado
+customer5673,sem depósito aprovado
+customer5674,sem depósito aprovado
+customer5675,sem depósito aprovado
+customer5676,sem depósito aprovado
+customer5677,sem depósito aprovado
+customer5678,sem depósito aprovado
+customer5679,sem depósito aprovado
+customer568,decrescente
+customer5680,sem depósito aprovado
+customer5681,sem depósito aprovado
+customer5682,sem depósito aprovado
+customer5683,sem depósito aprovado
+customer5684,sem depósito aprovado
+customer5685,sem depósito aprovado
+customer569,estável
+customer57,estável
+customer570,decrescente
+customer571,crescente
+customer572,estável
+customer573,histórico insuficiente
+customer574,estável
+customer575,estável
+customer576,estável
+customer577,crescente
+customer578,crescente
+customer579,estável
+customer58,estável
+customer580,estável
+customer581,estável
+customer582,crescente
+customer583,estável
+customer584,estável
+customer585,crescente
+customer586,crescente
+customer587,histórico insuficiente
+customer588,estável
+customer589,decrescente
+customer59,histórico insuficiente
+customer590,histórico insuficiente
+customer591,decrescente
+customer592,estável
+customer593,estável
+customer594,decrescente
+customer595,decrescente
+customer596,crescente
+customer597,estável
+customer598,decrescente
+customer599,histórico insuficiente
+customer6,histórico insuficiente
+customer60,decrescente
+customer600,estável
+customer601,estável
+customer602,estável
+customer603,crescente
+customer604,crescente
+customer605,histórico insuficiente
+customer606,decrescente
+customer607,histórico insuficiente
+customer608,estável
+customer609,crescente
+customer61,estável
+customer610,decrescente
+customer611,crescente
+customer612,crescente
+customer613,estável
+customer614,estável
+customer615,decrescente
+customer616,crescente
+customer617,estável
+customer618,decrescente
+customer619,histórico insuficiente
+customer62,estável
+customer620,crescente
+customer621,decrescente
+customer622,estável
+customer623,decrescente
+customer624,estável
+customer625,decrescente
+customer626,histórico insuficiente
+customer627,decrescente
+customer628,estável
+customer629,estável
+customer63,crescente
+customer630,decrescente
+customer631,crescente
+customer632,histórico insuficiente
+customer633,estável
+customer634,decrescente
+customer635,decrescente
+customer636,estável
+customer637,crescente
+customer638,decrescente
+customer639,crescente
+customer64,decrescente
+customer640,estável
+customer641,histórico insuficiente
+customer642,crescente
+customer643,decrescente
+customer644,estável
+customer645,estável
+customer646,decrescente
+customer647,estável
+customer648,estável
+customer649,crescente
+customer65,decrescente
+customer650,decrescente
+customer651,estável
+customer652,estável
+customer653,crescente
+customer654,decrescente
+customer655,decrescente
+customer656,decrescente
+customer657,crescente
+customer658,histórico insuficiente
+customer659,estável
+customer66,estável
+customer660,estável
+customer661,estável
+customer662,decrescente
+customer663,decrescente
+customer664,decrescente
+customer665,crescente
+customer666,histórico insuficiente
+customer667,estável
+customer668,decrescente
+customer669,decrescente
+customer67,crescente
+customer670,crescente
+customer671,decrescente
+customer672,estável
+customer673,histórico insuficiente
+customer674,crescente
+customer675,crescente
+customer676,crescente
+customer677,estável
+customer678,decrescente
+customer679,estável
+customer68,estável
+customer680,estável
+customer681,estável
+customer682,estável
+customer683,estável
+customer684,decrescente
+customer685,decrescente
+customer686,decrescente
+customer687,crescente
+customer688,crescente
+customer689,estável
+customer69,estável
+customer690,histórico insuficiente
+customer691,crescente
+customer692,crescente
+customer693,decrescente
+customer694,estável
+customer695,estável
+customer696,decrescente
+customer697,estável
+customer698,estável
+customer699,decrescente
+customer7,estável
+customer70,crescente
+customer700,estável
+customer701,decrescente
+customer702,histórico insuficiente
+customer703,decrescente
+customer704,crescente
+customer705,histórico insuficiente
+customer706,histórico insuficiente
+customer707,crescente
+customer708,crescente
+customer709,decrescente
+customer71,crescente
+customer710,histórico insuficiente
+customer711,crescente
+customer712,estável
+customer713,estável
+customer714,decrescente
+customer715,estável
+customer716,decrescente
+customer717,crescente
+customer718,estável
+customer719,estável
+customer72,decrescente
+customer720,histórico insuficiente
+customer721,crescente
+customer722,estável
+customer723,estável
+customer724,crescente
+customer725,estável
+customer726,crescente
+customer727,crescente
+customer728,crescente
+customer729,crescente
+customer73,estável
+customer730,estável
+customer731,estável
+customer732,estável
+customer733,histórico insuficiente
+customer734,estável
+customer735,histórico insuficiente
+customer736,estável
+customer737,crescente
+customer738,estável
+customer739,histórico insuficiente
+customer74,decrescente
+customer740,crescente
+customer741,estável
+customer742,estável
+customer743,histórico insuficiente
+customer744,decrescente
+customer745,estável
+customer746,estável
+customer747,crescente
+customer748,estável
+customer749,histórico insuficiente
+customer75,decrescente
+customer750,estável
+customer751,histórico insuficiente
+customer752,estável
+customer753,estável
+customer754,decrescente
+customer755,decrescente
+customer756,estável
+customer757,estável
+customer758,crescente
+customer759,estável
+customer76,crescente
+customer760,estável
+customer761,decrescente
+customer762,crescente
+customer763,estável
+customer764,estável
+customer765,histórico insuficiente
+customer766,decrescente
+customer767,histórico insuficiente
+customer768,estável
+customer769,estável
+customer77,estável
+customer770,estável
+customer771,histórico insuficiente
+customer772,decrescente
+customer773,histórico insuficiente
+customer774,decrescente
+customer775,crescente
+customer776,estável
+customer777,crescente
+customer778,histórico insuficiente
+customer779,estável
+customer78,estável
+customer780,estável
+customer781,decrescente
+customer782,estável
+customer783,estável
+customer784,histórico insuficiente
+customer785,estável
+customer786,decrescente
+customer787,crescente
+customer788,crescente
+customer789,crescente
+customer79,estável
+customer790,estável
+customer791,estável
+customer792,estável
+customer793,decrescente
+customer794,crescente
+customer795,crescente
+customer796,estável
+customer797,decrescente
+customer798,histórico insuficiente
+customer799,estável
+customer8,estável
+customer80,crescente
+customer800,decrescente
+customer801,estável
+customer802,estável
+customer803,decrescente
+customer804,decrescente
+customer805,histórico insuficiente
+customer806,histórico insuficiente
+customer807,decrescente
+customer808,crescente
+customer809,crescente
+customer81,estável
+customer810,crescente
+customer811,histórico insuficiente
+customer812,crescente
+customer813,estável
+customer814,histórico insuficiente
+customer815,decrescente
+customer816,estável
+customer817,histórico insuficiente
+customer818,histórico insuficiente
+customer819,crescente
+customer82,estável
+customer820,crescente
+customer821,decrescente
+customer822,estável
+customer823,crescente
+customer824,decrescente
+customer825,estável
+customer826,estável
+customer827,histórico insuficiente
+customer828,histórico insuficiente
+customer829,estável
+customer83,decrescente
+customer830,estável
+customer831,estável
+customer832,estável
+customer833,crescente
+customer834,estável
+customer835,decrescente
+customer836,histórico insuficiente
+customer837,estável
+customer838,estável
+customer839,histórico insuficiente
+customer84,crescente
+customer840,estável
+customer841,crescente
+customer842,estável
+customer843,histórico insuficiente
+customer844,estável
+customer845,crescente
+customer846,estável
+customer847,crescente
+customer848,histórico insuficiente
+customer849,estável
+customer85,estável
+customer850,decrescente
+customer851,estável
+customer852,histórico insuficiente
+customer853,histórico insuficiente
+customer854,estável
+customer855,decrescente
+customer856,estável
+customer857,estável
+customer858,histórico insuficiente
+customer859,estável
+customer86,estável
+customer860,estável
+customer861,crescente
+customer862,estável
+customer863,estável
+customer864,decrescente
+customer865,decrescente
+customer866,estável
+customer867,estável
+customer868,histórico insuficiente
+customer869,histórico insuficiente
+customer87,crescente
+customer870,estável
+customer871,estável
+customer872,estável
+customer873,histórico insuficiente
+customer874,estável
+customer875,decrescente
+customer876,histórico insuficiente
+customer877,decrescente
+customer878,crescente
+customer879,histórico insuficiente
+customer88,crescente
+customer880,decrescente
+customer881,crescente
+customer882,histórico insuficiente
+customer883,crescente
+customer884,estável
+customer885,crescente
+customer886,crescente
+customer887,estável
+customer888,decrescente
+customer889,estável
+customer89,estável
+customer890,crescente
+customer891,estável
+customer892,histórico insuficiente
+customer893,estável
+customer894,estável
+customer895,decrescente
+customer896,estável
+customer897,crescente
+customer898,decrescente
+customer899,estável
+customer9,estável
+customer90,estável
+customer900,decrescente
+customer901,estável
+customer902,histórico insuficiente
+customer903,histórico insuficiente
+customer904,decrescente
+customer905,estável
+customer906,crescente
+customer907,crescente
+customer908,crescente
+customer909,histórico insuficiente
+customer91,crescente
+customer910,estável
+customer911,crescente
+customer912,decrescente
+customer913,decrescente
+customer914,estável
+customer915,decrescente
+customer916,decrescente
+customer917,crescente
+customer918,estável
+customer919,histórico insuficiente
+customer92,estável
+customer920,estável
+customer921,estável
+customer922,crescente
+customer923,estável
+customer924,estável
+customer925,crescente
+customer926,estável
+customer927,decrescente
+customer928,estável
+customer929,histórico insuficiente
+customer93,decrescente
+customer930,decrescente
+customer931,estável
+customer932,estável
+customer933,crescente
+customer934,estável
+customer935,histórico insuficiente
+customer936,decrescente
+customer937,estável
+customer938,decrescente
+customer939,histórico insuficiente
+customer94,estável
+customer940,crescente
+customer941,decrescente
+customer942,crescente
+customer943,decrescente
+customer944,decrescente
+customer945,decrescente
+customer946,crescente
+customer947,estável
+customer948,crescente
+customer949,estável
+customer95,estável
+customer950,histórico insuficiente
+customer951,histórico insuficiente
+customer952,histórico insuficiente
+customer953,crescente
+customer954,crescente
+customer955,decrescente
+customer956,histórico insuficiente
+customer957,estável
+customer958,histórico insuficiente
+customer959,histórico insuficiente
+customer96,crescente
+customer960,histórico insuficiente
+customer961,estável
+customer962,estável
+customer963,decrescente
+customer964,estável
+customer965,estável
+customer966,estável
+customer967,estável
+customer968,histórico insuficiente
+customer969,histórico insuficiente
+customer97,histórico insuficiente
+customer970,crescente
+customer971,decrescente
+customer972,decrescente
+customer973,estável
+customer974,crescente
+customer975,estável
+customer976,crescente
+customer977,estável
+customer978,histórico insuficiente
+customer979,decrescente
+customer98,histórico insuficiente
+customer980,estável
+customer981,crescente
+customer982,estável
+customer983,estável
+customer984,crescente
+customer985,crescente
+customer986,crescente
+customer987,estável
+customer988,decrescente
+customer989,crescente
+customer99,crescente
+customer990,crescente
+customer991,histórico insuficiente
+customer992,crescente
+customer993,crescente
+customer994,decrescente
+customer995,crescente
+customer996,decrescente
+customer997,crescente
+customer998,histórico insuficiente
+customer999,estável

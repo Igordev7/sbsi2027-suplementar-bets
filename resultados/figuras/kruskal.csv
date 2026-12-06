@@ -1,0 +1,15 @@
+atributo,H,p,significativo
+valor_total_depositado,8904.848163705137,0.0,True
+ticket_medio,360.4196285919742,2.28145121963225e-80,True
+n_depositos,10299.739977621814,0.0,True
+depositos_por_dia_ativo,6317.3072450461705,0.0,True
+desvio_padrao_deposito,5720.1481576983315,0.0,True
+coef_variacao_deposito,7058.817247064339,0.0,True
+escalada_deposito,2.940389767429348,0.0863898845921587,False
+horas_saque_para_deposito,2342.2580861007013,0.0,True
+prop_madrugada_utc,1.1494443126250613,0.2836655046476557,False
+intervalo_medio_depositos_h,229.404207829644,8.040362670569906e-52,True
+dias_ativos,9669.845543291309,0.0,True
+taxa_recusa,4435.069372108805,0.0,True
+divergencia_metodo,132.54449476857621,1.137289150102246e-30,True
+insistencia_pos_recusa,5654.096231894243,0.0,True
