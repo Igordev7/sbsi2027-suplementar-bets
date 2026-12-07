@@ -36,9 +36,10 @@ Use exatamente as versões de `requirements.txt`. Com scikit-learn 1.8 ou superi
 | Kruskal-Wallis | `04_validation_stats.py` | 12 de 14 atributos com p < 0,05 |
 | Figuras 7 a 9 (anomalia) | `03_anomaly_detection.py`, `05_graficos_resultados.py` | 879 janelas (3,4%) na concordância 2 de 3; 12,7% vs 0,8% sinalizadas por perfil |
 | Desvio do próprio histórico | `03_anomaly_detection.py` | 15,1% de 15.994 janelas elegíveis |
-| Robustez: tamanho de efeito, bootstrap por cliente | `07_robustez_a.py` | ε² por atributo; ARI 0,978 ± 0,014 |
+| Robustez: tamanho de efeito, subamostragem por cliente | `07_robustez_a.py` | ε² por atributo; ARI 0,978 ± 0,013 (200 reamostras) |
 | Robustez: teste nulo e log1p | `08_robustez_b.py` | concentração 26,2x real vs 7,4x nulo; silhueta k=2 com log1p = 0,20 |
 | Validação sem reutilizar atributos | `09_validacao_holdout.py` | clusterização sem recusa/insistência/divergência: ARI 0,82 com a original; recusa 3,0% vs 1,4%; recusa maior no perfil intenso em 7 de 8 decis de volume |
+| Teste nulo com a regra de votação | `10_teste_nulo_votacao.py` | 20 bases nulas (atributos permutados): concentração de alertas no menor cluster 7,4x (IF; máx. 9,1) e 4,3x (votação 2 de 3; máx. 5,6); dados reais 26x e 17x |
 
 ## Método em resumo
 

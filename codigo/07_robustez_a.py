@@ -3,7 +3,7 @@
 
 (1) desvio do próprio histórico x alertas populacionais (sobreposição);
 (2) Kruskal-Wallis com tamanho de efeito (épsilon²), por janela e por cliente;
-(3) bootstrap reamostrando CLIENTES (30 x 80% dos clientes), não janelas;
+(3) subamostragem de CLIENTES sem reposição (200 x 80% dos clientes), não janelas;
 (4) concentração dos alertas do Isolation Forest no cluster de alta intensidade.
 
 Requer as saídas de 01-03. Uso: python 07_robustez_a.py ../dados
@@ -43,18 +43,18 @@ for c in FEAT:
     H,p=kruskal(*g); rows.append((c,round(H,2),p,round((H-1)/(nc-2),3)))
 print("\n[2b] nivel cliente (media por cliente, cluster majoritario), n=",nc)
 print(pd.DataFrame(rows,columns=["atributo","H","p","eps2"]).to_string(index=False))
-# (3) bootstrap por cliente
+# (3) subamostragem por cliente (sem reposição)
 X = df[FEAT].astype(float).values
 Xs = StandardScaler().fit_transform(X)
 full = KMeans(2,n_init=10,random_state=42).fit_predict(Xs)
 rng=np.random.default_rng(42); clientes=df.AccountIdentifier.values; uc=np.unique(clientes)
 aris=[]
-for i in range(30):
+for i in range(200):
     sel=rng.choice(uc,size=int(len(uc)*0.8),replace=False)
     m=np.isin(clientes,sel)
     lab=KMeans(2,n_init=10,random_state=42+i).fit_predict(Xs[m])
     aris.append(adjusted_rand_score(full[m],lab))
-print(f"\n[3] bootstrap por CLIENTE (30x80% clientes): ARI {np.mean(aris):.3f} ± {np.std(aris):.3f} min {np.min(aris):.3f}")
+print(f"\n[3] subamostragem por CLIENTE (200x80% clientes): ARI {np.mean(aris):.3f} ± {np.std(aris):.3f} min {np.min(aris):.3f}")
 # (4) null model: shuffle each column independently
 def conc(Xs_, seed):
     lab=KMeans(2,n_init=10,random_state=seed).fit_predict(Xs_)

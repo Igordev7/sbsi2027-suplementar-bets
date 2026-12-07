@@ -29,3 +29,4 @@ python 05_graficos_resultados.py ../dados/sports_features.csv
 python 07_robustez_a.py ../dados
 python 08_robustez_b.py ../dados
 python 09_validacao_holdout.py ../dados/sports_features.csv
+python 10_teste_nulo_votacao.py ../dados
